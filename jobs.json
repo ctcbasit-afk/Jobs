@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-30T12:36Z",
+ "updated": "2026-12-01T20:06Z",
  "status": {
   "LinkedIn:HR Manager": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Project Manager": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Operations Manager": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:Project Manager": 10,
+  "LinkedIn:Operations Manager": 10,
   "LinkedIn:Programme Manager": 10,
   "LinkedIn:Head of HR": 10,
   "LinkedIn:HR Officer": "error: HTTP Error 429: Too Many Requests",
@@ -12,15 +12,15 @@
   "LinkedIn:Programme Officer": 10,
   "LinkedIn:Operations Officer": 10,
   "LinkedIn:HR Associate": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:UNICEF Pakistan": 10,
+  "LinkedIn:UNICEF Pakistan": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:UNOPS Pakistan": 10,
-  "LinkedIn:WHO Pakistan": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:UNDP Pakistan": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:WHO Pakistan": 10,
+  "LinkedIn:UNDP Pakistan": 10,
   "LinkedIn:Shell Pakistan": 10,
   "LinkedIn:Wafi Energy": 10,
-  "LinkedIn:Pakistan State Oil": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:Pakistan State Oil": 10,
   "LinkedIn:OGDCL": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Attock": 10,
+  "LinkedIn:Attock": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:PARCO": 10
  },
  "jobs": [
@@ -267,6 +267,39 @@
    "fit": "Good fit"
   },
   {
+   "title": "Operations Manager",
+   "company": "SB Alliance (Pvt) Ltd.",
+   "location": "Lahore, Punjab, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/operations-manager-at-sb-alliance-pvt-ltd-4494242531",
+   "source": "LinkedIn",
+   "date": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Facility Lead (Last Mile Hub)-PK Logistics",
+   "company": "Daraz",
+   "location": "Karachi Division, Sindh, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/facility-lead-last-mile-hub-pk-logistics-at-daraz-4496296403",
+   "source": "LinkedIn",
+   "date": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Head of Enterprise Risk Review - Internal Audit - TJ / 2003578",
+   "company": "Recruit AI",
+   "location": "Lahore, Punjab, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/head-of-enterprise-risk-review-internal-audit-tj-2003578-at-recruit-ai-4496725046",
+   "source": "LinkedIn",
+   "date": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
    "title": "Quality Assurance/Program Manager",
    "company": "Solutyics",
    "location": "Lahore, Punjab, Pakistan",
@@ -311,6 +344,50 @@
    "fit": "Good fit"
   },
   {
+   "title": "Senior Project Manager - Building Construction - TJ / 2001764",
+   "company": "Recruit AI",
+   "location": "Islamabad, Islāmābād, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/senior-project-manager-building-construction-tj-2001764-at-recruit-ai-4496327794",
+   "source": "LinkedIn",
+   "date": "2026-11-30",
+   "first_seen": "2026-12-01",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Project Manager",
+   "company": "DWP Group",
+   "location": "Islamabad, Islāmābād, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/project-manager-at-dwp-group-4495927898",
+   "source": "LinkedIn",
+   "date": "2026-11-30",
+   "first_seen": "2026-12-01",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Project Manager",
+   "company": "Fatima Group",
+   "location": "Lahore, Punjab, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/project-manager-at-fatima-group-4495921508",
+   "source": "LinkedIn",
+   "date": "2026-11-30",
+   "first_seen": "2026-12-01",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Operations Manager",
+   "company": "Kinetic Business Solutions",
+   "location": "Lahore, Punjab, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/operations-manager-at-kinetic-business-solutions-4494542007",
+   "source": "LinkedIn",
+   "date": "2026-11-30",
+   "first_seen": "2026-12-01",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
    "title": "Warehouse Operations Manager - TJ / 1998902",
    "company": "Recruit AI",
    "location": "Karāchi, Sindh, Pakistan",
@@ -318,6 +395,17 @@
    "source": "LinkedIn",
    "date": "2026-11-28",
    "first_seen": "2026-11-29",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Project Manager-Data Analytics",
+   "company": "CERP | Evidence Matters",
+   "location": "Lahore, Punjab, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/project-manager-data-analytics-at-cerp-evidence-matters-4495381189",
+   "source": "LinkedIn",
+   "date": "2026-11-28",
+   "first_seen": "2026-12-01",
    "score": 60,
    "fit": "Good fit"
   },
@@ -1596,6 +1684,28 @@
    "first_seen": "2026-11-13",
    "score": 60,
    "fit": "Good fit"
+  },
+  {
+   "title": "Assistant Manager - Operations & Programs.COE PAK - Central Management.Operations Group-PAKCOE",
+   "company": "Mashreq",
+   "location": "Karachi Division, Sindh, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/assistant-manager-operations-programs-coe-pak-central-management-operations-group-pakcoe-at-mashreq-4496713435",
+   "source": "LinkedIn",
+   "date": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "score": 50,
+   "fit": "Check"
+  },
+  {
+   "title": "Assistant Manager Administration",
+   "company": "Amreli Steels Limited",
+   "location": "Karachi Division, Sindh, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/assistant-manager-administration-at-amreli-steels-limited-4496580753",
+   "source": "LinkedIn",
+   "date": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "score": 50,
+   "fit": "Check"
   },
   {
    "title": "Assistant Manager - Operations & Programs.COE PAK - Central Management.Operations Group-PAKCOE",
