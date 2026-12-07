@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-06T11:07Z",
+ "updated": "2026-12-07T12:20Z",
  "status": {
   "LinkedIn:HR Manager": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Project Manager": 10,
+  "LinkedIn:Project Manager": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Operations Manager": 10,
-  "LinkedIn:Programme Manager": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:Programme Manager": 10,
   "LinkedIn:Head of HR": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:HR Officer": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:HR Officer": 10,
   "LinkedIn:Admin Officer": 10,
-  "LinkedIn:Project Coordinator": 10,
-  "LinkedIn:Programme Officer": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Operations Officer": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:Project Coordinator": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:Programme Officer": 10,
+  "LinkedIn:Operations Officer": 10,
   "LinkedIn:HR Associate": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:UNICEF Pakistan": 10,
+  "LinkedIn:UNICEF Pakistan": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:UNOPS Pakistan": 10,
-  "LinkedIn:WHO Pakistan": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:WHO Pakistan": 10,
   "LinkedIn:UNDP Pakistan": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Shell Pakistan": 10,
+  "LinkedIn:Shell Pakistan": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Wafi Energy": 10,
   "LinkedIn:Pakistan State Oil": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:OGDCL": "error: HTTP Error 429: Too Many Requests",
@@ -333,6 +333,17 @@
    "fit": "Good fit"
   },
   {
+   "title": "Head of Compliance - JazzSure Insurance",
+   "company": "JazzWorld",
+   "location": "Karāchi, Sindh, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/head-of-compliance-jazzsure-insurance-at-jazzworld-4498581000",
+   "source": "LinkedIn",
+   "date": "2026-12-04",
+   "first_seen": "2026-12-07",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
    "title": "Director Business Growth Partner (South)",
    "company": "PTCL.Official",
    "location": "Karāchi, Sindh, Pakistan",
@@ -384,6 +395,17 @@
    "source": "LinkedIn",
    "date": "2026-12-03",
    "first_seen": "2026-12-06",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Admin & Event Specialist",
+   "company": "Scalemill",
+   "location": "Karāchi, Sindh, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/admin-event-specialist-at-scalemill-4497303772",
+   "source": "LinkedIn",
+   "date": "2026-12-03",
+   "first_seen": "2026-12-07",
    "score": 60,
    "fit": "Good fit"
   },
@@ -1488,39 +1510,6 @@
    "fit": "Good fit"
   },
   {
-   "title": "Unit Head Reconciliation & MIS (AVP / VP) - TJ / 1958534",
-   "company": "Recruit AI",
-   "location": "Karāchi, Sindh, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/unit-head-reconciliation-mis-avp-vp-tj-1958534-at-recruit-ai-4491201474",
-   "source": "LinkedIn",
-   "date": "2026-11-14",
-   "first_seen": "2026-11-15",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Payroll Specialist",
-   "company": "Assembly Talent",
-   "location": "Lahore, Punjab, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/payroll-specialist-at-assembly-talent-4481950341",
-   "source": "LinkedIn",
-   "date": "2026-11-14",
-   "first_seen": "2026-11-15",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Senior Manager, Technology Compliance - TJ / 1956022",
-   "company": "Recruit AI",
-   "location": "Lahore, Punjab, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/senior-manager-technology-compliance-tj-1956022-at-recruit-ai-4491097715",
-   "source": "LinkedIn",
-   "date": "2026-11-14",
-   "first_seen": "2026-11-15",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
    "title": "Business Director, Pakistan",
    "company": "WPP Media",
    "location": "Karāchi, Sindh, Pakistan",
@@ -1532,26 +1521,15 @@
    "fit": "Good fit"
   },
   {
-   "title": "Senior Manager Operations",
-   "company": "DP World",
-   "location": "Karāchi, Sindh, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/senior-manager-operations-at-dp-world-4488916469",
+   "title": "Branch Operations Manager Assistant Vice President III Grade",
+   "company": "Soneri bank limited",
+   "location": "Sialkot, Punjab, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/branch-operations-manager-assistant-vice-president-iii-grade-4497784836",
    "source": "LinkedIn",
-   "date": "2026-11-13",
-   "first_seen": "2026-11-15",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Director of Vendor Program Management, 2 Hour Learning (Remote) - $200,000/year USD",
-   "company": "Alpha School",
-   "location": "Lahore, Punjab, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/director-of-vendor-program-management-2-hour-learning-remote-%24200-000-year-usd-at-alpha-school-4488646922",
-   "source": "LinkedIn",
-   "date": "2026-11-13",
-   "first_seen": "2026-11-15",
-   "score": 60,
-   "fit": "Good fit"
+   "date": "2026-12-07",
+   "first_seen": "2026-12-07",
+   "score": 50,
+   "fit": "Check"
   },
   {
    "title": "Assistant Manager - Operations & Programs.COE PAK - Central Management.Operations Group-PAKCOE",
