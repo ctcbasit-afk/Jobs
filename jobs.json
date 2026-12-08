@@ -1,27 +1,27 @@
 {
- "updated": "2026-12-07T12:20Z",
+ "updated": "2026-12-08T13:47Z",
  "status": {
-  "LinkedIn:HR Manager": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:HR Manager": 10,
   "LinkedIn:Project Manager": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Operations Manager": 10,
+  "LinkedIn:Operations Manager": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Programme Manager": 10,
-  "LinkedIn:Head of HR": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:HR Officer": 10,
-  "LinkedIn:Admin Officer": 10,
+  "LinkedIn:Head of HR": 10,
+  "LinkedIn:HR Officer": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:Admin Officer": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Project Coordinator": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Programme Officer": 10,
   "LinkedIn:Operations Officer": 10,
   "LinkedIn:HR Associate": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:UNICEF Pakistan": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:UNICEF Pakistan": 10,
   "LinkedIn:UNOPS Pakistan": 10,
-  "LinkedIn:WHO Pakistan": 10,
-  "LinkedIn:UNDP Pakistan": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Shell Pakistan": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Wafi Energy": 10,
+  "LinkedIn:WHO Pakistan": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:UNDP Pakistan": 10,
+  "LinkedIn:Shell Pakistan": 10,
+  "LinkedIn:Wafi Energy": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Pakistan State Oil": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:OGDCL": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Attock": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:PARCO": 10
+  "LinkedIn:OGDCL": 10,
+  "LinkedIn:Attock": 10,
+  "LinkedIn:PARCO": "error: HTTP Error 429: Too Many Requests"
  },
  "jobs": [
   {
@@ -113,6 +113,17 @@
    "fit": "Best fit"
   },
   {
+   "title": "PTW Coordinator",
+   "company": "SeaOwl Energy Services",
+   "location": "Shekhūpura, Punjab, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/ptw-coordinator-at-seaowl-energy-services-4499284170",
+   "source": "LinkedIn",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-08",
+   "score": 75,
+   "fit": "Best fit"
+  },
+  {
    "title": "Program Officer - HR",
    "company": "Ghazali Education Foundation Pakistan",
    "location": "Lahore, Punjab, Pakistan",
@@ -201,6 +212,17 @@
    "fit": "Best fit"
   },
   {
+   "title": "Project Planner",
+   "company": "SeaOwl Energy Services",
+   "location": "Shekhūpura, Punjab, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/project-planner-at-seaowl-energy-services-4499220058",
+   "source": "LinkedIn",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-08",
+   "score": 65,
+   "fit": "Good fit"
+  },
+  {
    "title": "Systems & Infrastructure Administrator",
    "company": "PARCO - Pak-Arab Refinery Limited",
    "location": "Karāchi, Sindh, Pakistan",
@@ -231,6 +253,94 @@
    "date": "2026-11-19",
    "first_seen": "2026-11-25",
    "score": 65,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Human Resources Specialist",
+   "company": "co",
+   "location": "Lahore, Punjab, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/human-resources-specialist-4497425654",
+   "source": "LinkedIn",
+   "date": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "SAP Project Manager",
+   "company": "Systems Limited",
+   "location": "Punjab, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/sap-project-manager-at-systems-limited-4499854074",
+   "source": "LinkedIn",
+   "date": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Regional Manager Cloud Solutions & Project Management - South",
+   "company": "Zong 5G",
+   "location": "Karāchi, Sindh, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/regional-manager-cloud-solutions-project-management-south-at-zong-5g-4497417557",
+   "source": "LinkedIn",
+   "date": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Founding Operations Lead",
+   "company": "Vedic Nutrition",
+   "location": "Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/founding-operations-lead-at-vedic-nutrition-4498666819",
+   "source": "LinkedIn",
+   "date": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Services Specialist - General Operations Support",
+   "company": "GE Vernova",
+   "location": "Lahore, Punjab, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/services-specialist-general-operations-support-at-ge-vernova-4498669891",
+   "source": "LinkedIn",
+   "date": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "HR Services Lead-People",
+   "company": "Daraz",
+   "location": "Karachi Division, Sindh, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/hr-services-lead-people-at-daraz-4498429070",
+   "source": "LinkedIn",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-08",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Head of Strategy & Transformation",
+   "company": "Abbott",
+   "location": "Karāchi, Sindh, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/head-of-strategy-transformation-at-abbott-4499254199",
+   "source": "LinkedIn",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-08",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Onboarding and Payroll Specialist",
+   "company": "Assembly Talent",
+   "location": "Lahore, Punjab, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/onboarding-and-payroll-specialist-at-assembly-talent-4498466543",
+   "source": "LinkedIn",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-08",
+   "score": 60,
    "fit": "Good fit"
   },
   {
@@ -1400,61 +1510,6 @@
    "fit": "Good fit"
   },
   {
-   "title": "General Manager HR - Center of Excellence",
-   "company": "Pakistan International Airlines",
-   "location": "Islāmābād, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/general-manager-hr-center-of-excellence-at-pakistan-international-airlines-4490274719",
-   "source": "LinkedIn",
-   "date": "2026-11-16",
-   "first_seen": "2026-11-16",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Human Resources Lead",
-   "company": "HR Ways - Hiring Tech Talent",
-   "location": "Islāmābād, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/human-resources-lead-at-hr-ways-hiring-tech-talent-4490254647",
-   "source": "LinkedIn",
-   "date": "2026-11-16",
-   "first_seen": "2026-11-16",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Project Manager - Governance, Risk & Compliance (GRC)",
-   "company": "iGate Technologies Pakistan",
-   "location": "Islamabad, Islāmābād, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/project-manager-governance-risk-compliance-grc-at-igate-technologies-pakistan-4491510068",
-   "source": "LinkedIn",
-   "date": "2026-11-16",
-   "first_seen": "2026-11-16",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Operations Manager",
-   "company": "ibex. Pakistan",
-   "location": "Karachi Division, Sindh, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/operations-manager-at-ibex-pakistan-4490275756",
-   "source": "LinkedIn",
-   "date": "2026-11-16",
-   "first_seen": "2026-11-16",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Head of Operations & Business Growth (General Manager)",
-   "company": "Furniture Corner",
-   "location": "Lahore, Punjab, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/head-of-operations-business-growth-general-manager-4489735433",
-   "source": "LinkedIn",
-   "date": "2026-11-16",
-   "first_seen": "2026-11-16",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
    "title": "Project Manager 1",
    "company": "Zones IT Solutions",
    "location": "Islamabad, Islāmābād, Pakistan",
@@ -1506,17 +1561,6 @@
    "source": "LinkedIn",
    "date": "2026-11-16",
    "first_seen": "2026-11-23",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Business Director, Pakistan",
-   "company": "WPP Media",
-   "location": "Karāchi, Sindh, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/business-director-pakistan-at-wpp-media-4463474305",
-   "source": "LinkedIn",
-   "date": "2026-11-14",
-   "first_seen": "2026-11-16",
    "score": 60,
    "fit": "Good fit"
   },
@@ -1583,17 +1627,6 @@
    "source": "LinkedIn",
    "date": "2026-11-17",
    "first_seen": "2026-11-19",
-   "score": 50,
-   "fit": "Check"
-  },
-  {
-   "title": "Assistant Project Manager",
-   "company": "Judibas GOC",
-   "location": "Faisalabad, Punjab, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/assistant-project-manager-at-judibas-goc-4489734317",
-   "source": "LinkedIn",
-   "date": "2026-11-16",
-   "first_seen": "2026-11-16",
    "score": 50,
    "fit": "Check"
   }
