@@ -1,27 +1,27 @@
 {
- "updated": "2026-12-10T17:27Z",
+ "updated": "2026-12-11T18:51Z",
  "status": {
   "LinkedIn:HR Manager": 10,
   "LinkedIn:Project Manager": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Operations Manager": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Programme Manager": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:Programme Manager": 10,
   "LinkedIn:Head of HR": 10,
   "LinkedIn:HR Officer": 10,
-  "LinkedIn:Admin Officer": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:Admin Officer": 10,
   "LinkedIn:Project Coordinator": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Programme Officer": 10,
   "LinkedIn:Operations Officer": 10,
-  "LinkedIn:HR Associate": 10,
-  "LinkedIn:UNICEF Pakistan": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:UNOPS Pakistan": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:HR Associate": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:UNICEF Pakistan": 10,
+  "LinkedIn:UNOPS Pakistan": 10,
   "LinkedIn:WHO Pakistan": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:UNDP Pakistan": 10,
   "LinkedIn:Shell Pakistan": 10,
-  "LinkedIn:Wafi Energy": 10,
+  "LinkedIn:Wafi Energy": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Pakistan State Oil": 10,
   "LinkedIn:OGDCL": 10,
-  "LinkedIn:Attock": 10,
-  "LinkedIn:PARCO": 10
+  "LinkedIn:Attock": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:PARCO": "error: HTTP Error 429: Too Many Requests"
  },
  "jobs": [
   {
@@ -43,6 +43,17 @@
    "source": "LinkedIn",
    "date": "2026-12-10",
    "first_seen": "2026-12-10",
+   "score": 80,
+   "fit": "Best fit"
+  },
+  {
+   "title": "Logistics Officer (Head of Logistics & Deputy Head of Supply Chain) - CSTII - Islamabad, Pakistan",
+   "company": "World Food Programme",
+   "location": "Islamabad, Islāmābād, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/logistics-officer-head-of-logistics-deputy-head-of-supply-chain-cstii-islamabad-pakistan-at-world-food-programme-4500875495",
+   "source": "LinkedIn",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-11",
    "score": 80,
    "fit": "Best fit"
   },
@@ -98,17 +109,6 @@
    "source": "LinkedIn",
    "date": "2026-11-19",
    "first_seen": "2026-11-20",
-   "score": 80,
-   "fit": "Best fit"
-  },
-  {
-   "title": "Supply Chain Operations Manager",
-   "company": "Melbrew",
-   "location": "Karāchi, Sindh, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/supply-chain-operations-manager-at-melbrew-4490890512",
-   "source": "LinkedIn",
-   "date": "2026-11-18",
-   "first_seen": "2026-11-19",
    "score": 80,
    "fit": "Best fit"
   },
@@ -180,17 +180,6 @@
   },
   {
    "title": "UN Women: Operations Analyst, Islamabad, Pakistan, NOB, Fixed-Term Appointment",
-   "company": "UN Women",
-   "location": "Islamabad, Islāmābād, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/un-women-operations-analyst-islamabad-pakistan-nob-fixed-term-appointment-at-un-women-4492414376",
-   "source": "LinkedIn",
-   "date": "2026-11-19",
-   "first_seen": "2026-11-19",
-   "score": 75,
-   "fit": "Best fit"
-  },
-  {
-   "title": "UN Women: Operations Analyst, Islamabad, Pakistan, NOB, Fixed-Term Appointment",
    "company": "International Civil Aviation Organization",
    "location": "Islamabad, Islāmābād, Pakistan",
    "url": "https://pk.linkedin.com/jobs/view/un-women-operations-analyst-islamabad-pakistan-nob-fixed-term-appointment-at-international-civil-aviation-organization-4492421599",
@@ -245,6 +234,17 @@
    "fit": "Good fit"
   },
   {
+   "title": "Manager - Global Mobility Programmes",
+   "company": "Aga Khan University",
+   "location": "Karachi Division, Sindh, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/manager-global-mobility-programmes-at-aga-khan-university-4499116614",
+   "source": "LinkedIn",
+   "date": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
    "title": "HEAD OF HOSPITALITY",
    "company": "American Lycetuff DNK School System",
    "location": "Lahore, Punjab, Pakistan",
@@ -274,6 +274,17 @@
    "source": "LinkedIn",
    "date": "2026-12-10",
    "first_seen": "2026-12-10",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Managing Director – NEECA",
+   "company": "National Consulting for Business and Management Solutions (Pvt) Ltd.",
+   "location": "Islāmābād, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/managing-director-%E2%80%93-neeca-at-national-consulting-for-business-and-management-solutions-pvt-ltd-4498713857",
+   "source": "LinkedIn",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-11",
    "score": 60,
    "fit": "Good fit"
   },
@@ -1312,39 +1323,6 @@
    "fit": "Good fit"
   },
   {
-   "title": "Project Manager",
-   "company": "Habib Bank AG Zurich",
-   "location": "Karachi Division, Sindh, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/project-manager-at-habib-bank-ag-zurich-4491378273",
-   "source": "LinkedIn",
-   "date": "2026-11-19",
-   "first_seen": "2026-11-19",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Senior Project Program Manager",
-   "company": "LN Technologies",
-   "location": "Karāchi, Sindh, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/senior-project-program-manager-at-ln-technologies-4491395347",
-   "source": "LinkedIn",
-   "date": "2026-11-19",
-   "first_seen": "2026-11-19",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Human Resources Specialist",
-   "company": "Ahlan Ventures",
-   "location": "Islāmābād, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/human-resources-specialist-4461843140",
-   "source": "LinkedIn",
-   "date": "2026-11-19",
-   "first_seen": "2026-11-19",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
    "title": "HR Manager",
    "company": "Bestax Chartered Accountants",
    "location": "Lahore, Punjab, Pakistan",
@@ -1396,39 +1374,6 @@
    "source": "LinkedIn",
    "date": "2026-11-19",
    "first_seen": "2026-11-24",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "People Operations Lead",
-   "company": "Motive",
-   "location": "Islamabad, Islāmābād, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/people-operations-lead-at-motive-4490892237",
-   "source": "LinkedIn",
-   "date": "2026-11-18",
-   "first_seen": "2026-11-19",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Project Manager 1",
-   "company": "Zones IT Solutions",
-   "location": "Islamabad, Islāmābād, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/project-manager-1-at-zones-it-solutions-4490924509",
-   "source": "LinkedIn",
-   "date": "2026-11-17",
-   "first_seen": "2026-11-19",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Manager, Materials Operations",
-   "company": "adidas",
-   "location": "Lahore, Punjab, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/manager-materials-operations-at-adidas-4481453067",
-   "source": "LinkedIn",
-   "date": "2026-11-16",
-   "first_seen": "2026-11-19",
    "score": 60,
    "fit": "Good fit"
   },
@@ -1506,17 +1451,6 @@
    "source": "LinkedIn",
    "date": "2026-11-21",
    "first_seen": "2026-11-22",
-   "score": 50,
-   "fit": "Check"
-  },
-  {
-   "title": "Executive Assistant to Managing Director",
-   "company": "Prosvalley",
-   "location": "Sargodha, Punjab, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/executive-assistant-to-managing-director-at-prosvalley-4490113321",
-   "source": "LinkedIn",
-   "date": "2026-11-17",
-   "first_seen": "2026-11-19",
    "score": 50,
    "fit": "Check"
   }
