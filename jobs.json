@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-12T17:30Z",
+ "updated": "2026-12-13T16:50Z",
  "status": {
   "LinkedIn:HR Manager": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Project Manager": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:Project Manager": 10,
   "LinkedIn:Operations Manager": 10,
-  "LinkedIn:Programme Manager": 10,
-  "LinkedIn:Head of HR": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:HR Officer": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Admin Officer": 10,
+  "LinkedIn:Programme Manager": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:Head of HR": 10,
+  "LinkedIn:HR Officer": 10,
+  "LinkedIn:Admin Officer": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Project Coordinator": 10,
   "LinkedIn:Programme Officer": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Operations Officer": 10,
-  "LinkedIn:HR Associate": 10,
+  "LinkedIn:Operations Officer": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:HR Associate": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:UNICEF Pakistan": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:UNOPS Pakistan": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:UNOPS Pakistan": 10,
   "LinkedIn:WHO Pakistan": 10,
-  "LinkedIn:UNDP Pakistan": 10,
-  "LinkedIn:Shell Pakistan": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:UNDP Pakistan": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:Shell Pakistan": 10,
   "LinkedIn:Wafi Energy": 10,
-  "LinkedIn:Pakistan State Oil": 10,
+  "LinkedIn:Pakistan State Oil": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:OGDCL": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Attock": 10,
   "LinkedIn:PARCO": 10
@@ -54,6 +54,17 @@
    "source": "LinkedIn",
    "date": "2026-12-10",
    "first_seen": "2026-12-11",
+   "score": 80,
+   "fit": "Best fit"
+  },
+  {
+   "title": "Project Manager – Repair & Maintenance",
+   "company": "The Citizens Foundation",
+   "location": "Karachi Division, Sindh, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/project-manager-%E2%80%93-repair-maintenance-at-the-citizens-foundation-4500209567",
+   "source": "LinkedIn",
+   "date": "2026-12-09",
+   "first_seen": "2026-12-13",
    "score": 80,
    "fit": "Best fit"
   },
@@ -212,6 +223,28 @@
    "fit": "Good fit"
   },
   {
+   "title": "HR Services Lead-People",
+   "company": "Daraz",
+   "location": "Karachi Division, Sindh, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/hr-services-lead-people-at-daraz-4500912098",
+   "source": "LinkedIn",
+   "date": "2026-12-13",
+   "first_seen": "2026-12-13",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Unit Head Digital Channel Operations - TJ / 2011520",
+   "company": "Recruit AI",
+   "location": "Lahore, Punjab, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/unit-head-digital-channel-operations-tj-2011520-at-recruit-ai-4500020208",
+   "source": "LinkedIn",
+   "date": "2026-12-12",
+   "first_seen": "2026-12-13",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
    "title": "Manager - Global Mobility Programmes",
    "company": "Aga Khan University",
    "location": "Karachi Division, Sindh, Pakistan",
@@ -219,6 +252,17 @@
    "source": "LinkedIn",
    "date": "2026-12-11",
    "first_seen": "2026-12-11",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Project Manager",
+   "company": "Accelerec Ltd.",
+   "location": "Kasur, Punjab, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/project-manager-at-accelerec-ltd-4500108165",
+   "source": "LinkedIn",
+   "date": "2026-12-11",
+   "first_seen": "2026-12-13",
    "score": 60,
    "fit": "Good fit"
   },
@@ -263,6 +307,17 @@
    "source": "LinkedIn",
    "date": "2026-12-10",
    "first_seen": "2026-12-11",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Project Manager 2",
+   "company": "Zones IT Solutions",
+   "location": "Islamabad, Islāmābād, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/project-manager-2-at-zones-it-solutions-4476358165",
+   "source": "LinkedIn",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-13",
    "score": 60,
    "fit": "Good fit"
   },
@@ -1169,17 +1224,6 @@
    "fit": "Good fit"
   },
   {
-   "title": "Project Manager",
-   "company": "Lumovy Technology Solutions",
-   "location": "Lahore, Punjab, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/project-manager-at-lumovy-technology-solutions-4493235312",
-   "source": "LinkedIn",
-   "date": "2026-11-21",
-   "first_seen": "2026-11-21",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
    "title": "Program Manager – Public Health & Immunization",
    "company": "CERP | Evidence Matters",
    "location": "Lahore, Punjab, Pakistan",
@@ -1209,50 +1253,6 @@
    "source": "LinkedIn",
    "date": "2026-11-21",
    "first_seen": "2026-11-27",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Project Manager",
-   "company": "Contegris Technology Solutions",
-   "location": "Lahore, Punjab, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/project-manager-at-contegris-technology-solutions-4492596899",
-   "source": "LinkedIn",
-   "date": "2026-11-20",
-   "first_seen": "2026-11-21",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Clinical Project Manager",
-   "company": "Tigermed",
-   "location": "Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/clinical-project-manager-at-tigermed-4492576098",
-   "source": "LinkedIn",
-   "date": "2026-11-20",
-   "first_seen": "2026-11-21",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Branch Operations Manager - TJ / 1977536",
-   "company": "Recruit AI",
-   "location": "Faisalabad, Punjab, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/branch-operations-manager-tj-1977536-at-recruit-ai-4492921244",
-   "source": "LinkedIn",
-   "date": "2026-11-20",
-   "first_seen": "2026-11-21",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Head of Admin, Security & IR",
-   "company": "Shan Foods Private Limited",
-   "location": "Karāchi, Sindh, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/head-of-admin-security-ir-at-shan-foods-private-limited-4491930381",
-   "source": "LinkedIn",
-   "date": "2026-11-20",
-   "first_seen": "2026-11-21",
    "score": 60,
    "fit": "Good fit"
   },
