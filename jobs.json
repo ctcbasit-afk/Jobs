@@ -1,27 +1,27 @@
 {
- "updated": "2026-12-13T16:50Z",
+ "updated": "2026-12-14T18:09Z",
  "status": {
   "LinkedIn:HR Manager": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Project Manager": 10,
-  "LinkedIn:Operations Manager": 10,
+  "LinkedIn:Project Manager": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:Operations Manager": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Programme Manager": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Head of HR": 10,
   "LinkedIn:HR Officer": 10,
   "LinkedIn:Admin Officer": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Project Coordinator": 10,
+  "LinkedIn:Project Coordinator": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Programme Officer": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Operations Officer": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:HR Associate": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:UNICEF Pakistan": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:UNOPS Pakistan": 10,
-  "LinkedIn:WHO Pakistan": 10,
-  "LinkedIn:UNDP Pakistan": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:HR Associate": 10,
+  "LinkedIn:UNICEF Pakistan": 10,
+  "LinkedIn:UNOPS Pakistan": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:WHO Pakistan": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:UNDP Pakistan": 10,
   "LinkedIn:Shell Pakistan": 10,
-  "LinkedIn:Wafi Energy": 10,
+  "LinkedIn:Wafi Energy": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Pakistan State Oil": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:OGDCL": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:OGDCL": 10,
   "LinkedIn:Attock": 10,
-  "LinkedIn:PARCO": 10
+  "LinkedIn:PARCO": "error: HTTP Error 429: Too Many Requests"
  },
  "jobs": [
   {
@@ -223,6 +223,17 @@
    "fit": "Good fit"
   },
   {
+   "title": "Director Information Security",
+   "company": "Pakistan Digital Authority",
+   "location": "Islāmābād, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/director-information-security-at-pakistan-digital-authority-4500940906",
+   "source": "LinkedIn",
+   "date": "2026-12-14",
+   "first_seen": "2026-12-14",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
    "title": "HR Services Lead-People",
    "company": "Daraz",
    "location": "Karachi Division, Sindh, Pakistan",
@@ -362,6 +373,17 @@
    "source": "LinkedIn",
    "date": "2026-12-09",
    "first_seen": "2026-12-09",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Head of QC",
+   "company": "Abbott",
+   "location": "Karāchi, Sindh, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/head-of-qc-at-abbott-4498304188",
+   "source": "LinkedIn",
+   "date": "2026-12-09",
+   "first_seen": "2026-12-14",
    "score": 60,
    "fit": "Good fit"
   },
@@ -1224,17 +1246,6 @@
    "fit": "Good fit"
   },
   {
-   "title": "Program Manager – Public Health & Immunization",
-   "company": "CERP | Evidence Matters",
-   "location": "Lahore, Punjab, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/program-manager-%E2%80%93-public-health-immunization-at-cerp-evidence-matters-4492891735",
-   "source": "LinkedIn",
-   "date": "2026-11-21",
-   "first_seen": "2026-11-22",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
    "title": "Business Director, Pakistan",
    "company": "WPP Media",
    "location": "Karāchi, Sindh, Pakistan",
@@ -1253,17 +1264,6 @@
    "source": "LinkedIn",
    "date": "2026-11-21",
    "first_seen": "2026-11-27",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Senior Manager Stock Base Operations-PO",
-   "company": "Zong 5G",
-   "location": "Islāmābād, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/senior-manager-stock-base-operations-po-at-zong-5g-4491932071",
-   "source": "LinkedIn",
-   "date": "2026-11-20",
-   "first_seen": "2026-11-22",
    "score": 60,
    "fit": "Good fit"
   },
@@ -1341,17 +1341,6 @@
    "source": "LinkedIn",
    "date": "2026-11-27",
    "first_seen": "2026-12-03",
-   "score": 50,
-   "fit": "Check"
-  },
-  {
-   "title": "Assistant Manager - Operations & Programs.COE PAK - Central Management.Operations Group-PAKCOE",
-   "company": "Mashreq",
-   "location": "Karachi Division, Sindh, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/assistant-manager-operations-programs-coe-pak-central-management-operations-group-pakcoe-at-mashreq-4477697677",
-   "source": "LinkedIn",
-   "date": "2026-11-21",
-   "first_seen": "2026-11-22",
    "score": 50,
    "fit": "Check"
   }
