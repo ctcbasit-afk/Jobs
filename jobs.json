@@ -1,27 +1,27 @@
 {
- "updated": "2026-12-14T18:09Z",
+ "updated": "2026-12-15T22:23Z",
  "status": {
-  "LinkedIn:HR Manager": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Project Manager": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Operations Manager": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Programme Manager": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:HR Manager": 10,
+  "LinkedIn:Project Manager": 10,
+  "LinkedIn:Operations Manager": 10,
+  "LinkedIn:Programme Manager": 10,
   "LinkedIn:Head of HR": 10,
   "LinkedIn:HR Officer": 10,
-  "LinkedIn:Admin Officer": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Project Coordinator": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Programme Officer": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Operations Officer": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:Admin Officer": 10,
+  "LinkedIn:Project Coordinator": 10,
+  "LinkedIn:Programme Officer": 10,
+  "LinkedIn:Operations Officer": 10,
   "LinkedIn:HR Associate": 10,
-  "LinkedIn:UNICEF Pakistan": 10,
-  "LinkedIn:UNOPS Pakistan": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:WHO Pakistan": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:UNICEF Pakistan": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:UNOPS Pakistan": 10,
+  "LinkedIn:WHO Pakistan": 10,
   "LinkedIn:UNDP Pakistan": 10,
   "LinkedIn:Shell Pakistan": 10,
-  "LinkedIn:Wafi Energy": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Pakistan State Oil": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:Wafi Energy": 10,
+  "LinkedIn:Pakistan State Oil": 10,
   "LinkedIn:OGDCL": 10,
   "LinkedIn:Attock": 10,
-  "LinkedIn:PARCO": "error: HTTP Error 429: Too Many Requests"
+  "LinkedIn:PARCO": 10
  },
  "jobs": [
   {
@@ -223,6 +223,83 @@
    "fit": "Good fit"
   },
   {
+   "title": "Project Manager",
+   "company": "ASA Microfinance Bank (Pakistan) Limited",
+   "location": "Karachi Division, Sindh, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/project-manager-at-asa-microfinance-bank-pakistan-limited-4501462818",
+   "source": "LinkedIn",
+   "date": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Project Manager",
+   "company": "XTIUM",
+   "location": "Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/project-manager-at-xtium-4502716655",
+   "source": "LinkedIn",
+   "date": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Senior Ebook Project Manager",
+   "company": "Tri-Tech Digital",
+   "location": "Karachi Division, Sindh, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/senior-ebook-project-manager-at-tri-tech-digital-4500761136",
+   "source": "LinkedIn",
+   "date": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Manager Cyber Security Projects",
+   "company": "Mobilink Bank",
+   "location": "Islāmābād, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/manager-cyber-security-projects-at-mobilink-bank-4502618956",
+   "source": "LinkedIn",
+   "date": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Head of Pharmacy",
+   "company": "Human Linked",
+   "location": "Karachi Division, Sindh, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/head-of-pharmacy-at-human-linked-4500399602",
+   "source": "LinkedIn",
+   "date": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Senior Lifecycle Operations Specialist",
+   "company": "Motive",
+   "location": "Lahore, Punjab, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/senior-lifecycle-operations-specialist-at-motive-4500708740",
+   "source": "LinkedIn",
+   "date": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Manager/Executive Manager Government Projects",
+   "company": "easypaisa digital bank",
+   "location": "Islāmābād, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/manager-executive-manager-government-projects-at-easypaisa-digital-bank-4502646311",
+   "source": "LinkedIn",
+   "date": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
    "title": "Director Information Security",
    "company": "Pakistan Digital Authority",
    "location": "Islāmābād, Pakistan",
@@ -234,6 +311,28 @@
    "fit": "Good fit"
   },
   {
+   "title": "Senior AI Project Manager",
+   "company": "NexaQuanta",
+   "location": "Lahore, Punjab, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/senior-ai-project-manager-at-nexaquanta-4499950774",
+   "source": "LinkedIn",
+   "date": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Manager DBSS Operations & Governance",
+   "company": "JazzWorld",
+   "location": "Islamabad, Islāmābād, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/manager-dbss-operations-governance-at-jazzworld-4501901658",
+   "source": "LinkedIn",
+   "date": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
    "title": "HR Services Lead-People",
    "company": "Daraz",
    "location": "Karachi Division, Sindh, Pakistan",
@@ -241,6 +340,17 @@
    "source": "LinkedIn",
    "date": "2026-12-13",
    "first_seen": "2026-12-13",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Head of Verticals - B2G",
+   "company": "JazzWorld",
+   "location": "Islamabad, Islāmābād, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/head-of-verticals-b2g-at-jazzworld-4501787496",
+   "source": "LinkedIn",
+   "date": "2026-12-13",
+   "first_seen": "2026-12-15",
    "score": 60,
    "fit": "Good fit"
   },
@@ -274,6 +384,17 @@
    "source": "LinkedIn",
    "date": "2026-12-11",
    "first_seen": "2026-12-13",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Director of Hospital Operations",
+   "company": "PsychPlus",
+   "location": "Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/director-of-hospital-operations-at-psychplus-4497566452",
+   "source": "LinkedIn",
+   "date": "2026-12-11",
+   "first_seen": "2026-12-15",
    "score": 60,
    "fit": "Good fit"
   },
@@ -329,6 +450,17 @@
    "source": "LinkedIn",
    "date": "2026-12-10",
    "first_seen": "2026-12-13",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Associate Project Manager",
+   "company": "Tkxel",
+   "location": "Lahore, Punjab, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/associate-project-manager-at-tkxel-4500115194",
+   "source": "LinkedIn",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-15",
    "score": 60,
    "fit": "Good fit"
   },
@@ -1114,83 +1246,6 @@
    "fit": "Good fit"
   },
   {
-   "title": "Human Resources Manager",
-   "company": "Preventra",
-   "location": "Karāchi, Sindh, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/human-resources-manager-at-preventra-4492373727",
-   "source": "LinkedIn",
-   "date": "2026-11-23",
-   "first_seen": "2026-11-23",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Lead HR Business Partner - Services",
-   "company": "CureMD",
-   "location": "Lahore, Punjab, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/lead-hr-business-partner-services-at-curemd-4493740983",
-   "source": "LinkedIn",
-   "date": "2026-11-23",
-   "first_seen": "2026-11-23",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Senior Operations Manager",
-   "company": "Osynix Group",
-   "location": "Lahore, Punjab, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/senior-operations-manager-at-osynix-group-4492386226",
-   "source": "LinkedIn",
-   "date": "2026-11-23",
-   "first_seen": "2026-11-23",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Manager Strategy & Ops Planning (S&OP)-Logistics",
-   "company": "Daraz",
-   "location": "Karachi Division, Sindh, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/manager-strategy-ops-planning-s-op-logistics-at-daraz-4473216643",
-   "source": "LinkedIn",
-   "date": "2026-11-23",
-   "first_seen": "2026-11-23",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Director Business Growth Partner (Technology - HQ & North)",
-   "company": "PTCL.Official",
-   "location": "Islamabad, Islāmābād, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/director-business-growth-partner-technology-hq-north-at-ptcl-official-4493628478",
-   "source": "LinkedIn",
-   "date": "2026-11-23",
-   "first_seen": "2026-11-23",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Human Resources Operations Specialist",
-   "company": "Systems Limited",
-   "location": "Lahore, Punjab, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/human-resources-operations-specialist-at-systems-limited-4493623151",
-   "source": "LinkedIn",
-   "date": "2026-11-23",
-   "first_seen": "2026-11-23",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "HR Operations Specialist - TJ / 1986346",
-   "company": "Recruit AI",
-   "location": "Lahore, Punjab, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/hr-operations-specialist-tj-1986346-at-recruit-ai-4493638110",
-   "source": "LinkedIn",
-   "date": "2026-11-23",
-   "first_seen": "2026-11-23",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
    "title": "Senior Project Manager - Services",
    "company": "Motive",
    "location": "Pakistan",
@@ -1224,28 +1279,6 @@
    "fit": "Good fit"
   },
   {
-   "title": "Human Resources Director",
-   "company": "IRx Global LLC",
-   "location": "Karāchi, Sindh, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/human-resources-director-at-irx-global-llc-4492354840",
-   "source": "LinkedIn",
-   "date": "2026-11-22",
-   "first_seen": "2026-11-23",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "HR Director",
-   "company": "digital.enterprises",
-   "location": "Karāchi, Sindh, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/hr-director-at-digital-enterprises-4493547247",
-   "source": "LinkedIn",
-   "date": "2026-11-22",
-   "first_seen": "2026-11-23",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
    "title": "Business Director, Pakistan",
    "company": "WPP Media",
    "location": "Karāchi, Sindh, Pakistan",
@@ -1275,17 +1308,6 @@
    "source": "LinkedIn",
    "date": "2026-11-19",
    "first_seen": "2026-11-24",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Manager Administration",
-   "company": "Convo",
-   "location": "Islamabad, Islāmābād, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/manager-administration-at-convo-4490293662",
-   "source": "LinkedIn",
-   "date": "2026-11-16",
-   "first_seen": "2026-11-23",
    "score": 60,
    "fit": "Good fit"
   },
