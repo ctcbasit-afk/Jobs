@@ -1,27 +1,27 @@
 {
- "updated": "2026-12-16T13:49Z",
+ "updated": "2026-12-17T09:01Z",
  "status": {
-  "LinkedIn:HR Manager": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Project Manager": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Operations Manager": 10,
+  "LinkedIn:HR Manager": 10,
+  "LinkedIn:Project Manager": 10,
+  "LinkedIn:Operations Manager": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Programme Manager": 10,
-  "LinkedIn:Head of HR": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:HR Officer": 10,
-  "LinkedIn:Admin Officer": 10,
+  "LinkedIn:Head of HR": 10,
+  "LinkedIn:HR Officer": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:Admin Officer": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Project Coordinator": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Programme Officer": 10,
   "LinkedIn:Operations Officer": 10,
   "LinkedIn:HR Associate": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:UNICEF Pakistan": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:UNICEF Pakistan": 10,
   "LinkedIn:UNOPS Pakistan": 10,
   "LinkedIn:WHO Pakistan": 10,
-  "LinkedIn:UNDP Pakistan": 10,
-  "LinkedIn:Shell Pakistan": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Wafi Energy": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:UNDP Pakistan": 8,
+  "LinkedIn:Shell Pakistan": 10,
+  "LinkedIn:Wafi Energy": 10,
   "LinkedIn:Pakistan State Oil": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:OGDCL": 10,
+  "LinkedIn:OGDCL": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Attock": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:PARCO": "error: HTTP Error 429: Too Many Requests"
+  "LinkedIn:PARCO": 10
  },
  "jobs": [
   {
@@ -33,6 +33,17 @@
    "date": "2026-11-26",
    "first_seen": "2026-11-26",
    "score": 100,
+   "fit": "Best fit"
+  },
+  {
+   "title": "Pakistan HR Specialist/HR Manager",
+   "company": "Growatt New Energy",
+   "location": "Karāchi, Sindh, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/pakistan-hr-specialist-hr-manager-at-growatt-new-energy-4502351289",
+   "source": "LinkedIn",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-17",
+   "score": 80,
    "fit": "Best fit"
   },
   {
@@ -87,17 +98,6 @@
    "source": "LinkedIn",
    "date": "2026-12-04",
    "first_seen": "2026-12-06",
-   "score": 80,
-   "fit": "Best fit"
-  },
-  {
-   "title": "Head of Products and Analytics",
-   "company": "The Citizens Foundation",
-   "location": "Karachi Division, Sindh, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/head-of-products-and-analytics-at-the-citizens-foundation-4494606988",
-   "source": "LinkedIn",
-   "date": "2026-11-25",
-   "first_seen": "2026-11-25",
    "score": 80,
    "fit": "Best fit"
   },
@@ -190,14 +190,25 @@
    "fit": "Good fit"
   },
   {
-   "title": "UN Women: Human Resources Assistant, Islamabad, Pakistan, G5, Fixed-Term Appointment",
-   "company": "International Civil Aviation Organization",
-   "location": "Islamabad, Islāmābād, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/un-women-human-resources-assistant-islamabad-pakistan-g5-fixed-term-appointment-at-international-civil-aviation-organization-4492422476",
+   "title": "Project Delivery Lead",
+   "company": "Crewlogix Technologies",
+   "location": "Lahore, Punjab, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/project-delivery-lead-at-crewlogix-technologies-4501654762",
    "source": "LinkedIn",
-   "date": "2026-11-19",
-   "first_seen": "2026-11-25",
-   "score": 65,
+   "date": "2026-12-17",
+   "first_seen": "2026-12-17",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Director HR-Akhuwat Institute Kasur",
+   "company": "Akhuwat",
+   "location": "Kasur District, Punjab, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/director-hr-akhuwat-institute-kasur-at-akhuwat-4501670017",
+   "source": "LinkedIn",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-17",
+   "score": 60,
    "fit": "Good fit"
   },
   {
@@ -219,6 +230,17 @@
    "source": "LinkedIn",
    "date": "2026-12-16",
    "first_seen": "2026-12-16",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Director Governance & Compliance",
+   "company": "PTCL.Official",
+   "location": "Islamabad, Islāmābād, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/director-governance-compliance-at-ptcl-official-4503052484",
+   "source": "LinkedIn",
+   "date": "2026-12-16",
+   "first_seen": "2026-12-17",
    "score": 60,
    "fit": "Good fit"
   },
@@ -296,6 +318,17 @@
    "source": "LinkedIn",
    "date": "2026-12-15",
    "first_seen": "2026-12-15",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Program Manager, Strategy Operations",
+   "company": "Motive",
+   "location": "Lahore, Punjab, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/program-manager-strategy-operations-at-motive-4484662885",
+   "source": "LinkedIn",
+   "date": "2026-12-15",
+   "first_seen": "2026-12-17",
    "score": 60,
    "fit": "Good fit"
   },
@@ -1114,17 +1147,6 @@
    "fit": "Good fit"
   },
   {
-   "title": "Project Implementation Manager",
-   "company": "LN Technologies",
-   "location": "Karachi Division, Sindh, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/project-implementation-manager-at-ln-technologies-4493091680",
-   "source": "LinkedIn",
-   "date": "2026-11-25",
-   "first_seen": "2026-11-25",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
    "title": "Marketplace Operations Specialist",
    "company": "Edge",
    "location": "Islāmābād, Pakistan",
@@ -1132,61 +1154,6 @@
    "source": "LinkedIn",
    "date": "2026-11-25",
    "first_seen": "2026-11-27",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Project Manager",
-   "company": "Descon",
-   "location": "Lahore, Punjab, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/project-manager-at-descon-4493050106",
-   "source": "LinkedIn",
-   "date": "2026-11-24",
-   "first_seen": "2026-11-25",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "E-book Project Manager (Night shift Only)",
-   "company": "Innovatix Hub",
-   "location": "Karachi Division, Sindh, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/e-book-project-manager-night-shift-only-at-innovatix-hub-4493054277",
-   "source": "LinkedIn",
-   "date": "2026-11-24",
-   "first_seen": "2026-11-25",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Operations Manager",
-   "company": "Holidazzle",
-   "location": "Sukkur, Sindh, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/operations-manager-at-holidazzle-4493018483",
-   "source": "LinkedIn",
-   "date": "2026-11-24",
-   "first_seen": "2026-11-25",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Sr. Project Manager",
-   "company": "Zones IT Solutions",
-   "location": "Islamabad, Islāmābād, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/sr-project-manager-at-zones-it-solutions-4393920262",
-   "source": "LinkedIn",
-   "date": "2026-11-24",
-   "first_seen": "2026-11-25",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Director Program Management, 2 Hour Learning (Remote) - $200,000/year USD",
-   "company": "Alpha School",
-   "location": "Rawalpindi, Punjab, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/director-program-management-2-hour-learning-remote-%24200-000-year-usd-at-alpha-school-4494729994",
-   "source": "LinkedIn",
-   "date": "2026-11-24",
-   "first_seen": "2026-11-25",
    "score": 60,
    "fit": "Good fit"
   },
