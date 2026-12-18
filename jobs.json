@@ -1,40 +1,29 @@
 {
- "updated": "2026-12-17T09:01Z",
+ "updated": "2026-12-18T08:58Z",
  "status": {
   "LinkedIn:HR Manager": 10,
-  "LinkedIn:Project Manager": 10,
+  "LinkedIn:Project Manager": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Operations Manager": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Programme Manager": 10,
+  "LinkedIn:Programme Manager": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Head of HR": 10,
   "LinkedIn:HR Officer": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Admin Officer": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Project Coordinator": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Programme Officer": 10,
-  "LinkedIn:Operations Officer": 10,
+  "LinkedIn:Programme Officer": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:Operations Officer": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:HR Associate": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:UNICEF Pakistan": 10,
-  "LinkedIn:UNOPS Pakistan": 10,
+  "LinkedIn:UNICEF Pakistan": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:UNOPS Pakistan": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:WHO Pakistan": 10,
-  "LinkedIn:UNDP Pakistan": 8,
-  "LinkedIn:Shell Pakistan": 10,
-  "LinkedIn:Wafi Energy": 10,
+  "LinkedIn:UNDP Pakistan": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:Shell Pakistan": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:Wafi Energy": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Pakistan State Oil": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:OGDCL": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Attock": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:PARCO": 10
+  "LinkedIn:PARCO": "error: HTTP Error 429: Too Many Requests"
  },
  "jobs": [
-  {
-   "title": "Team Lead - Programme Specialist (Open to Internal and External Applicants)",
-   "company": "UNDP Careers",
-   "location": "Islamabad, Islāmābād, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/team-lead-programme-specialist-open-to-internal-and-external-applicants-at-undp-careers-4495278400",
-   "source": "LinkedIn",
-   "date": "2026-11-26",
-   "first_seen": "2026-11-26",
-   "score": 100,
-   "fit": "Best fit"
-  },
   {
    "title": "Pakistan HR Specialist/HR Manager",
    "company": "Growatt New Energy",
@@ -329,6 +318,17 @@
    "source": "LinkedIn",
    "date": "2026-12-15",
    "first_seen": "2026-12-17",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Head of Institution Business",
+   "company": "GSK",
+   "location": "Karāchi, Sindh, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/head-of-institution-business-at-gsk-4500710296",
+   "source": "LinkedIn",
+   "date": "2026-12-15",
+   "first_seen": "2026-12-18",
    "score": 60,
    "fit": "Good fit"
   },
@@ -1154,28 +1154,6 @@
    "source": "LinkedIn",
    "date": "2026-11-25",
    "first_seen": "2026-11-27",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Director Program Management, 2 Hour Learning (Remote) - $200,000/year USD",
-   "company": "Alpha School",
-   "location": "Karāchi, Sindh, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/director-program-management-2-hour-learning-remote-%24200-000-year-usd-at-alpha-school-4494744403",
-   "source": "LinkedIn",
-   "date": "2026-11-24",
-   "first_seen": "2026-11-26",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Business Director, Pakistan",
-   "company": "WPP Media",
-   "location": "Karāchi, Sindh, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/business-director-pakistan-at-wpp-media-4492316341",
-   "source": "LinkedIn",
-   "date": "2026-11-21",
-   "first_seen": "2026-11-26",
    "score": 60,
    "fit": "Good fit"
   },
