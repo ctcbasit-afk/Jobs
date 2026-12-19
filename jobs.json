@@ -1,27 +1,27 @@
 {
- "updated": "2026-12-18T08:58Z",
+ "updated": "2026-12-19T08:46Z",
  "status": {
   "LinkedIn:HR Manager": 10,
-  "LinkedIn:Project Manager": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Operations Manager": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Programme Manager": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:Project Manager": 10,
+  "LinkedIn:Operations Manager": 10,
+  "LinkedIn:Programme Manager": 10,
   "LinkedIn:Head of HR": 10,
-  "LinkedIn:HR Officer": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Admin Officer": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Project Coordinator": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Programme Officer": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Operations Officer": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:HR Associate": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:UNICEF Pakistan": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:UNOPS Pakistan": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:HR Officer": 10,
+  "LinkedIn:Admin Officer": 10,
+  "LinkedIn:Project Coordinator": 10,
+  "LinkedIn:Programme Officer": 10,
+  "LinkedIn:Operations Officer": 10,
+  "LinkedIn:HR Associate": 10,
+  "LinkedIn:UNICEF Pakistan": 10,
+  "LinkedIn:UNOPS Pakistan": 10,
   "LinkedIn:WHO Pakistan": 10,
-  "LinkedIn:UNDP Pakistan": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Shell Pakistan": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Wafi Energy": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Pakistan State Oil": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:OGDCL": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Attock": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:PARCO": "error: HTTP Error 429: Too Many Requests"
+  "LinkedIn:UNDP Pakistan": 10,
+  "LinkedIn:Shell Pakistan": 10,
+  "LinkedIn:Wafi Energy": 10,
+  "LinkedIn:Pakistan State Oil": 10,
+  "LinkedIn:OGDCL": 10,
+  "LinkedIn:Attock": 10,
+  "LinkedIn:PARCO": 10
  },
  "jobs": [
   {
@@ -91,6 +91,17 @@
    "fit": "Best fit"
   },
   {
+   "title": "Program Officer",
+   "company": "Ghazali Education Foundation Pakistan",
+   "location": "Lahore, Punjab, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/program-officer-at-ghazali-education-foundation-pakistan-4502409408",
+   "source": "LinkedIn",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-19",
+   "score": 75,
+   "fit": "Best fit"
+  },
+  {
    "title": "PTW Coordinator",
    "company": "SeaOwl Energy Services",
    "location": "Shekhūpura, Punjab, Pakistan",
@@ -109,39 +120,6 @@
    "source": "LinkedIn",
    "date": "2026-12-03",
    "first_seen": "2026-12-04",
-   "score": 75,
-   "fit": "Best fit"
-  },
-  {
-   "title": "Project Management Support Officer",
-   "company": "UNOPS",
-   "location": "Islamabad, Islāmābād, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/project-management-support-officer-at-unops-4493876734",
-   "source": "LinkedIn",
-   "date": "2026-11-27",
-   "first_seen": "2026-11-27",
-   "score": 75,
-   "fit": "Best fit"
-  },
-  {
-   "title": "Project Management Support Associate",
-   "company": "UNOPS",
-   "location": "Islamabad, Islāmābād, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/project-management-support-associate-at-unops-4493870922",
-   "source": "LinkedIn",
-   "date": "2026-11-27",
-   "first_seen": "2026-11-27",
-   "score": 75,
-   "fit": "Best fit"
-  },
-  {
-   "title": "Administration Associate",
-   "company": "UNOPS",
-   "location": "Islamabad, Islāmābād, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/administration-associate-at-unops-4493885298",
-   "source": "LinkedIn",
-   "date": "2026-11-27",
-   "first_seen": "2026-11-27",
    "score": 75,
    "fit": "Best fit"
   },
@@ -179,6 +157,94 @@
    "fit": "Good fit"
   },
   {
+   "title": "Project Lead",
+   "company": "The Careers Factory 🇵🇰",
+   "location": "Lahore, Punjab, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/project-lead-at-the-careers-factory-%F0%9F%87%B5%F0%9F%87%B0-4502081851",
+   "source": "LinkedIn",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Operations Manager",
+   "company": "Stranger Soccer",
+   "location": "Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/operations-manager-at-stranger-soccer-4503984285",
+   "source": "LinkedIn",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Facility Lead-Logistics",
+   "company": "Daraz",
+   "location": "Karachi Division, Sindh, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/facility-lead-logistics-at-daraz-4502951970",
+   "source": "LinkedIn",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Manager Operations, MEP",
+   "company": "Aga Khan University",
+   "location": "Karachi Division, Sindh, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/manager-operations-mep-at-aga-khan-university-4502523017",
+   "source": "LinkedIn",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Senior Manager – Market Operations",
+   "company": "Fulcrum Pvt. Limited",
+   "location": "Karāchi, Sindh, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/senior-manager-%E2%80%93-market-operations-at-fulcrum-pvt-limited-4503998076",
+   "source": "LinkedIn",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "HR Operations Specialist - TJ / 2023360",
+   "company": "Recruit AI",
+   "location": "Lahore, Punjab, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/hr-operations-specialist-tj-2023360-at-recruit-ai-4503974535",
+   "source": "LinkedIn",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Amazon Operations Manager (Fully Remote)",
+   "company": "Adaptive Teams",
+   "location": "Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/amazon-operations-manager-fully-remote-at-adaptive-teams-4502066172",
+   "source": "LinkedIn",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Head of Central Procurement",
+   "company": "DWP Group",
+   "location": "Lahore, Punjab, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/head-of-central-procurement-at-dwp-group-4502935152",
+   "source": "LinkedIn",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
    "title": "Project Delivery Lead",
    "company": "Crewlogix Technologies",
    "location": "Lahore, Punjab, Pakistan",
@@ -197,6 +263,17 @@
    "source": "LinkedIn",
    "date": "2026-12-17",
    "first_seen": "2026-12-17",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Associate / Senior Associate - Lead Management Team Coordinator - Karachi",
+   "company": "EY",
+   "location": "Karachi Division, Sindh, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/associate-senior-associate-lead-management-team-coordinator-karachi-at-ey-4502418490",
+   "source": "LinkedIn",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-19",
    "score": 60,
    "fit": "Good fit"
   },
@@ -1070,50 +1147,6 @@
    "fit": "Good fit"
   },
   {
-   "title": "Human Resources Development Specialist",
-   "company": "Job’s Update",
-   "location": "Faisalabad, Punjab, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/human-resources-development-specialist-at-job%E2%80%99s-update-4493803201",
-   "source": "LinkedIn",
-   "date": "2026-11-27",
-   "first_seen": "2026-11-27",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Lead, Logistics Operations",
-   "company": "foodpanda",
-   "location": "Karāchi, Sindh, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/lead-logistics-operations-at-foodpanda-4495068180",
-   "source": "LinkedIn",
-   "date": "2026-11-27",
-   "first_seen": "2026-11-27",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Regional Director",
-   "company": "Fulcrum Pvt. Limited",
-   "location": "Islamabad, Islāmābād, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/regional-director-at-fulcrum-pvt-limited-4495597629",
-   "source": "LinkedIn",
-   "date": "2026-11-27",
-   "first_seen": "2026-11-27",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "HR Specialist",
-   "company": "Zoomlion",
-   "location": "Karachi Division, Sindh, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/hr-specialist-at-zoomlion-4495590675",
-   "source": "LinkedIn",
-   "date": "2026-11-27",
-   "first_seen": "2026-11-27",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
    "title": "Operations Manager",
    "company": "ALAY",
    "location": "Lahore, Punjab, Pakistan",
@@ -1125,17 +1158,6 @@
    "fit": "Good fit"
   },
   {
-   "title": "Project Manager 2",
-   "company": "Zones IT Solutions",
-   "location": "Islamabad, Islāmābād, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/project-manager-2-at-zones-it-solutions-4461261075",
-   "source": "LinkedIn",
-   "date": "2026-11-26",
-   "first_seen": "2026-11-27",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
    "title": "HEAD OF HOSPITALITY",
    "company": "American Lycetuff DNK School System",
    "location": "Lahore, Punjab, Pakistan",
@@ -1143,28 +1165,6 @@
    "source": "LinkedIn",
    "date": "2026-11-26",
    "first_seen": "2026-11-30",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Marketplace Operations Specialist",
-   "company": "Edge",
-   "location": "Islāmābād, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/marketplace-operations-specialist-at-edge-4493418919",
-   "source": "LinkedIn",
-   "date": "2026-11-25",
-   "first_seen": "2026-11-27",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Construction Manager – Multistorey Commercial & Residential Projects",
-   "company": "Takmeel Square",
-   "location": "Bahawalpur, Punjab, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/construction-manager-%E2%80%93-multistorey-commercial-residential-projects-at-takmeel-square-4492303590",
-   "source": "LinkedIn",
-   "date": "2026-11-21",
-   "first_seen": "2026-11-27",
    "score": 60,
    "fit": "Good fit"
   },
