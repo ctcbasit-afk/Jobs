@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-19T08:46Z",
+ "updated": "2026-12-20T08:51Z",
  "status": {
   "LinkedIn:HR Manager": 10,
-  "LinkedIn:Project Manager": 10,
-  "LinkedIn:Operations Manager": 10,
-  "LinkedIn:Programme Manager": 10,
-  "LinkedIn:Head of HR": 10,
+  "LinkedIn:Project Manager": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:Operations Manager": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:Programme Manager": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:Head of HR": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:HR Officer": 10,
   "LinkedIn:Admin Officer": 10,
   "LinkedIn:Project Coordinator": 10,
   "LinkedIn:Programme Officer": 10,
-  "LinkedIn:Operations Officer": 10,
-  "LinkedIn:HR Associate": 10,
+  "LinkedIn:Operations Officer": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:HR Associate": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:UNICEF Pakistan": 10,
   "LinkedIn:UNOPS Pakistan": 10,
   "LinkedIn:WHO Pakistan": 10,
@@ -20,7 +20,7 @@
   "LinkedIn:Wafi Energy": 10,
   "LinkedIn:Pakistan State Oil": 10,
   "LinkedIn:OGDCL": 10,
-  "LinkedIn:Attock": 10,
+  "LinkedIn:Attock": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:PARCO": 10
  },
  "jobs": [
@@ -274,6 +274,17 @@
    "source": "LinkedIn",
    "date": "2026-12-17",
    "first_seen": "2026-12-19",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Learning Operations Lead",
+   "company": "LiveGenie",
+   "location": "Karāchi, Sindh, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/learning-operations-lead-at-livegenie-4501690438",
+   "source": "LinkedIn",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-20",
    "score": 60,
    "fit": "Good fit"
   },
