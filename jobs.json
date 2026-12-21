@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-20T08:51Z",
+ "updated": "2026-12-21T09:53Z",
  "status": {
   "LinkedIn:HR Manager": 10,
   "LinkedIn:Project Manager": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Operations Manager": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Programme Manager": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Head of HR": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:HR Officer": 10,
+  "LinkedIn:Programme Manager": 10,
+  "LinkedIn:Head of HR": 10,
+  "LinkedIn:HR Officer": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Admin Officer": 10,
   "LinkedIn:Project Coordinator": 10,
-  "LinkedIn:Programme Officer": 10,
-  "LinkedIn:Operations Officer": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:HR Associate": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:UNICEF Pakistan": 10,
+  "LinkedIn:Programme Officer": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:Operations Officer": 10,
+  "LinkedIn:HR Associate": 10,
+  "LinkedIn:UNICEF Pakistan": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:UNOPS Pakistan": 10,
   "LinkedIn:WHO Pakistan": 10,
-  "LinkedIn:UNDP Pakistan": 10,
-  "LinkedIn:Shell Pakistan": 10,
+  "LinkedIn:UNDP Pakistan": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:Shell Pakistan": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Wafi Energy": 10,
   "LinkedIn:Pakistan State Oil": 10,
-  "LinkedIn:OGDCL": 10,
-  "LinkedIn:Attock": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:OGDCL": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:Attock": 10,
   "LinkedIn:PARCO": 10
  },
  "jobs": [
@@ -135,6 +135,17 @@
    "fit": "Best fit"
   },
   {
+   "title": "Administration Assistant",
+   "company": "Tameer  E Hayat Foundation",
+   "location": "Mānsehra, Khyber Pakhtunkhwa, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/administration-assistant-4502850779",
+   "source": "LinkedIn",
+   "date": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "score": 65,
+   "fit": "Good fit"
+  },
+  {
    "title": "Project Planner",
    "company": "SeaOwl Energy Services",
    "location": "Shekhūpura, Punjab, Pakistan",
@@ -154,6 +165,50 @@
    "date": "2026-12-02",
    "first_seen": "2026-12-04",
    "score": 65,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Head of Operations",
+   "company": "The Value Core",
+   "location": "Karāchi, Sindh, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/head-of-operations-at-the-value-core-4502861737",
+   "source": "LinkedIn",
+   "date": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Junior Operations Manager",
+   "company": "Home Assist",
+   "location": "Lahore, Punjab, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/junior-operations-manager-at-home-assist-4502862412",
+   "source": "LinkedIn",
+   "date": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Facilities and Compliance Manager - TJ / 2025322",
+   "company": "Recruit AI",
+   "location": "Sialkot, Punjab, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/facilities-and-compliance-manager-tj-2025322-at-recruit-ai-4504369195",
+   "source": "LinkedIn",
+   "date": "2026-12-19",
+   "first_seen": "2026-12-21",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Head of Operations",
+   "company": "Hightech Solutions",
+   "location": "Lahore, Punjab, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/head-of-operations-at-hightech-solutions-4503369515",
+   "source": "LinkedIn",
+   "date": "2026-12-19",
+   "first_seen": "2026-12-21",
+   "score": 60,
    "fit": "Good fit"
   },
   {
@@ -241,6 +296,28 @@
    "source": "LinkedIn",
    "date": "2026-12-18",
    "first_seen": "2026-12-19",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Office Administration Manager - TJ / 2023436",
+   "company": "Recruit AI",
+   "location": "Islamabad, Islāmābād, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/office-administration-manager-tj-2023436-at-recruit-ai-4504121554",
+   "source": "LinkedIn",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-21",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Project Manager 2",
+   "company": "Zones IT Solutions",
+   "location": "Islamabad, Islāmābād, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/project-manager-2-at-zones-it-solutions-4461261075",
+   "source": "LinkedIn",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-21",
    "score": 60,
    "fit": "Good fit"
   },
@@ -1136,17 +1213,6 @@
    "fit": "Good fit"
   },
   {
-   "title": "Warehouse Operations Manager - TJ / 1998902",
-   "company": "Recruit AI",
-   "location": "Karāchi, Sindh, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/warehouse-operations-manager-tj-1998902-at-recruit-ai-4496048059",
-   "source": "LinkedIn",
-   "date": "2026-11-28",
-   "first_seen": "2026-11-29",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
    "title": "Project Manager-Data Analytics",
    "company": "CERP | Evidence Matters",
    "location": "Lahore, Punjab, Pakistan",
@@ -1154,17 +1220,6 @@
    "source": "LinkedIn",
    "date": "2026-11-28",
    "first_seen": "2026-12-01",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Operations Manager",
-   "company": "ALAY",
-   "location": "Lahore, Punjab, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/operations-manager-at-alay-4493892364",
-   "source": "LinkedIn",
-   "date": "2026-11-27",
-   "first_seen": "2026-11-29",
    "score": 60,
    "fit": "Good fit"
   },
