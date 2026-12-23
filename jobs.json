@@ -1,27 +1,27 @@
 {
- "updated": "2026-12-22T09:40Z",
+ "updated": "2026-12-23T09:20Z",
  "status": {
-  "LinkedIn:HR Manager": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Project Manager": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Operations Manager": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Programme Manager": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Head of HR": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:HR Officer": 10,
-  "LinkedIn:Admin Officer": 10,
-  "LinkedIn:Project Coordinator": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Programme Officer": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Operations Officer": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:HR Manager": 10,
+  "LinkedIn:Project Manager": 10,
+  "LinkedIn:Operations Manager": 10,
+  "LinkedIn:Programme Manager": 10,
+  "LinkedIn:Head of HR": 10,
+  "LinkedIn:HR Officer": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:Admin Officer": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:Project Coordinator": 10,
+  "LinkedIn:Programme Officer": 10,
+  "LinkedIn:Operations Officer": 10,
   "LinkedIn:HR Associate": 10,
   "LinkedIn:UNICEF Pakistan": 10,
   "LinkedIn:UNOPS Pakistan": 10,
-  "LinkedIn:WHO Pakistan": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:WHO Pakistan": 10,
   "LinkedIn:UNDP Pakistan": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Shell Pakistan": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Wafi Energy": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Pakistan State Oil": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:Shell Pakistan": 10,
+  "LinkedIn:Wafi Energy": 10,
+  "LinkedIn:Pakistan State Oil": 10,
   "LinkedIn:OGDCL": 10,
   "LinkedIn:Attock": 10,
-  "LinkedIn:PARCO": "error: HTTP Error 429: Too Many Requests"
+  "LinkedIn:PARCO": 10
  },
  "jobs": [
   {
@@ -113,6 +113,17 @@
    "fit": "Best fit"
   },
   {
+   "title": "Cluster Coordinator",
+   "company": "Allah Wale Foundation",
+   "location": "Lahore, Punjab, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/cluster-coordinator-at-allah-wale-foundation-4502876195",
+   "source": "LinkedIn",
+   "date": "2026-12-21",
+   "first_seen": "2026-12-23",
+   "score": 75,
+   "fit": "Best fit"
+  },
+  {
    "title": "Program Officer",
    "company": "Ghazali Education Foundation Pakistan",
    "location": "Lahore, Punjab, Pakistan",
@@ -144,6 +155,17 @@
    "first_seen": "2026-12-04",
    "score": 75,
    "fit": "Best fit"
+  },
+  {
+   "title": "Assistant Manager Regional HR",
+   "company": "The Citizens Foundation",
+   "location": "Sukkur, Sindh, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/assistant-manager-regional-hr-at-the-citizens-foundation-4504590205",
+   "source": "LinkedIn",
+   "date": "2026-12-21",
+   "first_seen": "2026-12-23",
+   "score": 70,
+   "fit": "Good fit"
   },
   {
    "title": "Administration Assistant",
@@ -190,6 +212,61 @@
    "fit": "Good fit"
   },
   {
+   "title": "People and Culture Lead",
+   "company": "SPERTON - Where Great People Meet",
+   "location": "Lahore, Punjab, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/people-and-culture-lead-at-sperton-where-great-people-meet-4505909633",
+   "source": "LinkedIn",
+   "date": "2026-12-23",
+   "first_seen": "2026-12-23",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Human Resources Specialist",
+   "company": "BYD Pakistan",
+   "location": "Lahore, Punjab, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/human-resources-specialist-at-byd-pakistan-4505606545",
+   "source": "LinkedIn",
+   "date": "2026-12-23",
+   "first_seen": "2026-12-23",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Operations Manager",
+   "company": "ibex. Pakistan",
+   "location": "Karachi Division, Sindh, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/operations-manager-at-ibex-pakistan-4504448228",
+   "source": "LinkedIn",
+   "date": "2026-12-22",
+   "first_seen": "2026-12-23",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Operations Specialist",
+   "company": "Contour Software",
+   "location": "Islamabad, Islāmābād, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/operations-specialist-at-contour-software-4505476815",
+   "source": "LinkedIn",
+   "date": "2026-12-22",
+   "first_seen": "2026-12-23",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Director – Strategic Procurement & Vendor Management",
+   "company": "CareCloud",
+   "location": "Islamabad, Islāmābād, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/director-%E2%80%93-strategic-procurement-vendor-management-at-carecloud-4503503646",
+   "source": "LinkedIn",
+   "date": "2026-12-22",
+   "first_seen": "2026-12-23",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
    "title": "Head of Operations",
    "company": "The Value Core",
    "location": "Karāchi, Sindh, Pakistan",
@@ -219,6 +296,39 @@
    "source": "LinkedIn",
    "date": "2026-12-21",
    "first_seen": "2026-12-22",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Project Manager",
+   "company": "Zameen Developments",
+   "location": "Lahore, Punjab, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/project-manager-at-zameen-developments-4502836830",
+   "source": "LinkedIn",
+   "date": "2026-12-21",
+   "first_seen": "2026-12-23",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Branch Operations Manager - Sialkot",
+   "company": "Standard Chartered",
+   "location": "Sialkot, Punjab, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/branch-operations-manager-sialkot-at-standard-chartered-4503680422",
+   "source": "LinkedIn",
+   "date": "2026-12-21",
+   "first_seen": "2026-12-23",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Director of Hospital Operations",
+   "company": "PsychPlus",
+   "location": "Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/director-of-hospital-operations-at-psychplus-4504011914",
+   "source": "LinkedIn",
+   "date": "2026-12-21",
+   "first_seen": "2026-12-23",
    "score": 60,
    "fit": "Good fit"
   },
@@ -351,6 +461,17 @@
    "source": "LinkedIn",
    "date": "2026-12-18",
    "first_seen": "2026-12-21",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Lead, Logistics Operations",
+   "company": "foodpanda",
+   "location": "Karāchi, Sindh, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/lead-logistics-operations-at-foodpanda-4495068180",
+   "source": "LinkedIn",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-23",
    "score": 60,
    "fit": "Good fit"
   },
@@ -1103,39 +1224,6 @@
    "fit": "Good fit"
   },
   {
-   "title": "Operations Manager",
-   "company": "SB Alliance (Pvt) Ltd.",
-   "location": "Lahore, Punjab, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/operations-manager-at-sb-alliance-pvt-ltd-4494242531",
-   "source": "LinkedIn",
-   "date": "2026-12-01",
-   "first_seen": "2026-12-01",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Facility Lead (Last Mile Hub)-PK Logistics",
-   "company": "Daraz",
-   "location": "Karachi Division, Sindh, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/facility-lead-last-mile-hub-pk-logistics-at-daraz-4496296403",
-   "source": "LinkedIn",
-   "date": "2026-12-01",
-   "first_seen": "2026-12-01",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Head of Enterprise Risk Review - Internal Audit - TJ / 2003578",
-   "company": "Recruit AI",
-   "location": "Lahore, Punjab, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/head-of-enterprise-risk-review-internal-audit-tj-2003578-at-recruit-ai-4496725046",
-   "source": "LinkedIn",
-   "date": "2026-12-01",
-   "first_seen": "2026-12-01",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
    "title": "Project Manager",
    "company": "Accelerec Ltd.",
    "location": "Multan, Punjab, Pakistan",
@@ -1143,50 +1231,6 @@
    "source": "LinkedIn",
    "date": "2026-12-01",
    "first_seen": "2026-12-03",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Senior Project Manager - Building Construction - TJ / 2001764",
-   "company": "Recruit AI",
-   "location": "Islamabad, Islāmābād, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/senior-project-manager-building-construction-tj-2001764-at-recruit-ai-4496327794",
-   "source": "LinkedIn",
-   "date": "2026-11-30",
-   "first_seen": "2026-12-01",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Project Manager",
-   "company": "DWP Group",
-   "location": "Islamabad, Islāmābād, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/project-manager-at-dwp-group-4495927898",
-   "source": "LinkedIn",
-   "date": "2026-11-30",
-   "first_seen": "2026-12-01",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Project Manager",
-   "company": "Fatima Group",
-   "location": "Lahore, Punjab, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/project-manager-at-fatima-group-4495921508",
-   "source": "LinkedIn",
-   "date": "2026-11-30",
-   "first_seen": "2026-12-01",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Operations Manager",
-   "company": "Kinetic Business Solutions",
-   "location": "Lahore, Punjab, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/operations-manager-at-kinetic-business-solutions-4494542007",
-   "source": "LinkedIn",
-   "date": "2026-11-30",
-   "first_seen": "2026-12-01",
    "score": 60,
    "fit": "Good fit"
   },
@@ -1202,15 +1246,15 @@
    "fit": "Good fit"
   },
   {
-   "title": "Project Manager-Data Analytics",
-   "company": "CERP | Evidence Matters",
+   "title": "Assistant HR Manager - TJ / 2028770",
+   "company": "Recruit AI",
    "location": "Lahore, Punjab, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/project-manager-data-analytics-at-cerp-evidence-matters-4495381189",
+   "url": "https://pk.linkedin.com/jobs/view/assistant-hr-manager-tj-2028770-at-recruit-ai-4505175616",
    "source": "LinkedIn",
-   "date": "2026-11-28",
-   "first_seen": "2026-12-01",
-   "score": 60,
-   "fit": "Good fit"
+   "date": "2026-12-22",
+   "first_seen": "2026-12-23",
+   "score": 50,
+   "fit": "Check"
   },
   {
    "title": "Assistant Manager, Claims Operations - TJ / 2011626",
@@ -1231,28 +1275,6 @@
    "source": "LinkedIn",
    "date": "2026-12-07",
    "first_seen": "2026-12-07",
-   "score": 50,
-   "fit": "Check"
-  },
-  {
-   "title": "Assistant Manager - Operations & Programs.COE PAK - Central Management.Operations Group-PAKCOE",
-   "company": "Mashreq",
-   "location": "Karachi Division, Sindh, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/assistant-manager-operations-programs-coe-pak-central-management-operations-group-pakcoe-at-mashreq-4496713435",
-   "source": "LinkedIn",
-   "date": "2026-12-01",
-   "first_seen": "2026-12-01",
-   "score": 50,
-   "fit": "Check"
-  },
-  {
-   "title": "Assistant Manager Administration",
-   "company": "Amreli Steels Limited",
-   "location": "Karachi Division, Sindh, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/assistant-manager-administration-at-amreli-steels-limited-4496580753",
-   "source": "LinkedIn",
-   "date": "2026-12-01",
-   "first_seen": "2026-12-01",
    "score": 50,
    "fit": "Check"
   },
