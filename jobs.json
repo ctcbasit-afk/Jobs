@@ -1,27 +1,27 @@
 {
- "updated": "2026-12-23T09:20Z",
+ "updated": "2026-12-24T09:37Z",
  "status": {
   "LinkedIn:HR Manager": 10,
   "LinkedIn:Project Manager": 10,
   "LinkedIn:Operations Manager": 10,
   "LinkedIn:Programme Manager": 10,
   "LinkedIn:Head of HR": 10,
-  "LinkedIn:HR Officer": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Admin Officer": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Project Coordinator": 10,
+  "LinkedIn:HR Officer": 10,
+  "LinkedIn:Admin Officer": 10,
+  "LinkedIn:Project Coordinator": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Programme Officer": 10,
   "LinkedIn:Operations Officer": 10,
-  "LinkedIn:HR Associate": 10,
+  "LinkedIn:HR Associate": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:UNICEF Pakistan": 10,
   "LinkedIn:UNOPS Pakistan": 10,
   "LinkedIn:WHO Pakistan": 10,
-  "LinkedIn:UNDP Pakistan": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:UNDP Pakistan": 10,
   "LinkedIn:Shell Pakistan": 10,
   "LinkedIn:Wafi Energy": 10,
   "LinkedIn:Pakistan State Oil": 10,
-  "LinkedIn:OGDCL": 10,
-  "LinkedIn:Attock": 10,
-  "LinkedIn:PARCO": 10
+  "LinkedIn:OGDCL": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:Attock": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:PARCO": "error: HTTP Error 429: Too Many Requests"
  },
  "jobs": [
   {
@@ -212,6 +212,28 @@
    "fit": "Good fit"
   },
   {
+   "title": "Service Delivery / Project Manager",
+   "company": "People Perfect",
+   "location": "Karachi Division, Sindh, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/service-delivery-project-manager-at-people-perfect-4506145767",
+   "source": "LinkedIn",
+   "date": "2026-12-24",
+   "first_seen": "2026-12-24",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Human Resources Specialist",
+   "company": "Summit Strategies - HR Consulting & Solution Pvt. Ltd.",
+   "location": "Faisalabad, Punjab, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/human-resources-specialist-4503894569",
+   "source": "LinkedIn",
+   "date": "2026-12-24",
+   "first_seen": "2026-12-24",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
    "title": "People and Culture Lead",
    "company": "SPERTON - Where Great People Meet",
    "location": "Lahore, Punjab, Pakistan",
@@ -230,6 +252,50 @@
    "source": "LinkedIn",
    "date": "2026-12-23",
    "first_seen": "2026-12-23",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Deputy Manager HR & Administration",
+   "company": "Fulcrum Pvt. Limited",
+   "location": "Karāchi, Sindh, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/deputy-manager-hr-administration-at-fulcrum-pvt-limited-4505931710",
+   "source": "LinkedIn",
+   "date": "2026-12-23",
+   "first_seen": "2026-12-24",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Payroll Manager",
+   "company": "Habib Bank AG Zurich",
+   "location": "Karachi Division, Sindh, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/payroll-manager-at-habib-bank-ag-zurich-4503588516",
+   "source": "LinkedIn",
+   "date": "2026-12-23",
+   "first_seen": "2026-12-24",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "People Operations Lead",
+   "company": "Motive",
+   "location": "Islamabad, Islāmābād, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/people-operations-lead-at-motive-4503813113",
+   "source": "LinkedIn",
+   "date": "2026-12-23",
+   "first_seen": "2026-12-24",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Field Inspections and Back Office Operations Specialist - Commodities",
+   "company": "Bureau Veritas",
+   "location": "Lahore, Punjab, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/field-inspections-and-back-office-operations-specialist-commodities-at-bureau-veritas-4504902796",
+   "source": "LinkedIn",
+   "date": "2026-12-23",
+   "first_seen": "2026-12-24",
    "score": 60,
    "fit": "Good fit"
   },
@@ -263,6 +329,17 @@
    "source": "LinkedIn",
    "date": "2026-12-22",
    "first_seen": "2026-12-23",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Operations Manager - Pakistan Remote",
+   "company": "Home Pick",
+   "location": "Islamabad, Islāmābād, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/operations-manager-pakistan-remote-at-home-pick-4504669885",
+   "source": "LinkedIn",
+   "date": "2026-12-22",
+   "first_seen": "2026-12-24",
    "score": 60,
    "fit": "Good fit"
   },
@@ -1253,6 +1330,17 @@
    "source": "LinkedIn",
    "date": "2026-12-22",
    "first_seen": "2026-12-23",
+   "score": 50,
+   "fit": "Check"
+  },
+  {
+   "title": "Assistant Manager - Operations & Programs.COE PAK - Central Management.Operations Group-PAKCOE",
+   "company": "Mashreq",
+   "location": "Karachi Division, Sindh, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/assistant-manager-operations-programs-coe-pak-central-management-operations-group-pakcoe-at-mashreq-4496713435",
+   "source": "LinkedIn",
+   "date": "2026-12-22",
+   "first_seen": "2026-12-24",
    "score": 50,
    "fit": "Check"
   },
