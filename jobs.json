@@ -1,27 +1,27 @@
 {
- "updated": "2026-12-24T09:37Z",
+ "updated": "2026-12-25T09:40Z",
  "status": {
   "LinkedIn:HR Manager": 10,
   "LinkedIn:Project Manager": 10,
-  "LinkedIn:Operations Manager": 10,
-  "LinkedIn:Programme Manager": 10,
+  "LinkedIn:Operations Manager": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:Programme Manager": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Head of HR": 10,
   "LinkedIn:HR Officer": 10,
   "LinkedIn:Admin Officer": 10,
-  "LinkedIn:Project Coordinator": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Programme Officer": 10,
-  "LinkedIn:Operations Officer": 10,
+  "LinkedIn:Project Coordinator": 10,
+  "LinkedIn:Programme Officer": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:Operations Officer": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:HR Associate": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:UNICEF Pakistan": 10,
+  "LinkedIn:UNICEF Pakistan": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:UNOPS Pakistan": 10,
   "LinkedIn:WHO Pakistan": 10,
-  "LinkedIn:UNDP Pakistan": 10,
-  "LinkedIn:Shell Pakistan": 10,
+  "LinkedIn:UNDP Pakistan": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:Shell Pakistan": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Wafi Energy": 10,
   "LinkedIn:Pakistan State Oil": 10,
   "LinkedIn:OGDCL": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Attock": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:PARCO": "error: HTTP Error 429: Too Many Requests"
+  "LinkedIn:Attock": 10,
+  "LinkedIn:PARCO": 10
  },
  "jobs": [
   {
@@ -230,6 +230,72 @@
    "source": "LinkedIn",
    "date": "2026-12-24",
    "first_seen": "2026-12-24",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Senior HR Manager",
+   "company": "Reach First",
+   "location": "Islamabad, Islāmābād, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/senior-hr-manager-at-reach-first-4505214121",
+   "source": "LinkedIn",
+   "date": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "HR Services Lead-People",
+   "company": "Daraz",
+   "location": "Karachi Division, Sindh, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/hr-services-lead-people-at-daraz-4504996962",
+   "source": "LinkedIn",
+   "date": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Performance Management Lead (HR)",
+   "company": "KnowledgeCity",
+   "location": "Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/performance-management-lead-hr-at-knowledgecity-4506196321",
+   "source": "LinkedIn",
+   "date": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "HEAD OF HOSPITALITY",
+   "company": "American Lycetuff DNK School System",
+   "location": "Lahore, Punjab, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/head-of-hospitality-at-american-lycetuff-dnk-school-system-4505225109",
+   "source": "LinkedIn",
+   "date": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Administrative Specialist",
+   "company": "Fulcrum Pvt. Limited",
+   "location": "Lahore, Punjab, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/administrative-specialist-at-fulcrum-pvt-limited-4506172496",
+   "source": "LinkedIn",
+   "date": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Administrative & CRM Management Specialist",
+   "company": "Cloud Rexpo",
+   "location": "Rawalpindi, Punjab, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/administrative-crm-management-specialist-at-cloud-rexpo-4504205027",
+   "source": "LinkedIn",
+   "date": "2026-12-24",
+   "first_seen": "2026-12-25",
    "score": 60,
    "fit": "Good fit"
   },
@@ -1213,83 +1279,6 @@
    "fit": "Good fit"
   },
   {
-   "title": "HR Manager",
-   "company": "Indigo Walk",
-   "location": "Lahore District, Punjab, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/hr-manager-at-indigo-walk-4495133979",
-   "source": "LinkedIn",
-   "date": "2026-12-02",
-   "first_seen": "2026-12-03",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "HR Manager - Talent Acquisition & Employee Relations - TJ / 1993632",
-   "company": "Recruit AI",
-   "location": "Karāchi, Sindh, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/hr-manager-talent-acquisition-employee-relations-tj-1993632-at-recruit-ai-4497633416",
-   "source": "LinkedIn",
-   "date": "2026-12-02",
-   "first_seen": "2026-12-03",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "HR Operations & Talent Acquisition Lead",
-   "company": "Xorora",
-   "location": "Lahore District, Punjab, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/hr-operations-talent-acquisition-lead-at-xorora-4495192046",
-   "source": "LinkedIn",
-   "date": "2026-12-02",
-   "first_seen": "2026-12-03",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Senior Project Manager - Construction & Development",
-   "company": "Fulcrum Pvt. Limited",
-   "location": "Karāchi, Sindh, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/senior-project-manager-construction-development-at-fulcrum-pvt-limited-4497643381",
-   "source": "LinkedIn",
-   "date": "2026-12-02",
-   "first_seen": "2026-12-03",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Associate Project Manager (PMP Certified)",
-   "company": "VaporVM",
-   "location": "Lahore, Punjab, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/associate-project-manager-pmp-certified-at-vaporvm-4496904628",
-   "source": "LinkedIn",
-   "date": "2026-12-02",
-   "first_seen": "2026-12-03",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Adminstration Manager - Chinese Speaker",
-   "company": "Medialinks",
-   "location": "Lahore, Punjab, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/adminstration-manager-chinese-speaker-at-medialinks-4497295406",
-   "source": "LinkedIn",
-   "date": "2026-12-02",
-   "first_seen": "2026-12-03",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Human Resources Specialist, Lab Attendant",
-   "company": "Asna Group",
-   "location": "Sargodha, Punjab, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/human-resources-specialist-lab-attendant-at-asna-group-4495139087",
-   "source": "LinkedIn",
-   "date": "2026-12-02",
-   "first_seen": "2026-12-03",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
    "title": "Enablement Operations Manager",
    "company": "brightwheel",
    "location": "Islamabad, Islāmābād, Pakistan",
@@ -1297,17 +1286,6 @@
    "source": "LinkedIn",
    "date": "2026-12-02",
    "first_seen": "2026-12-04",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Project Manager",
-   "company": "Accelerec Ltd.",
-   "location": "Multan, Punjab, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/project-manager-at-accelerec-ltd-4496658502",
-   "source": "LinkedIn",
-   "date": "2026-12-01",
-   "first_seen": "2026-12-03",
    "score": 60,
    "fit": "Good fit"
   },
@@ -1363,17 +1341,6 @@
    "source": "LinkedIn",
    "date": "2026-12-07",
    "first_seen": "2026-12-07",
-   "score": 50,
-   "fit": "Check"
-  },
-  {
-   "title": "Assistant Manager Human Resources",
-   "company": "DBS Solutions",
-   "location": "Lahore, Punjab, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/assistant-manager-human-resources-at-dbs-solutions-4493885541",
-   "source": "LinkedIn",
-   "date": "2026-11-27",
-   "first_seen": "2026-12-03",
    "score": 50,
    "fit": "Check"
   }
