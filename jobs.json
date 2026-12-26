@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:40Z",
+ "updated": "2026-12-26T09:13Z",
  "status": {
   "LinkedIn:HR Manager": 10,
   "LinkedIn:Project Manager": 10,
@@ -7,18 +7,18 @@
   "LinkedIn:Programme Manager": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Head of HR": 10,
   "LinkedIn:HR Officer": 10,
-  "LinkedIn:Admin Officer": 10,
-  "LinkedIn:Project Coordinator": 10,
+  "LinkedIn:Admin Officer": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:Project Coordinator": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Programme Officer": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Operations Officer": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:HR Associate": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:UNICEF Pakistan": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:Operations Officer": 10,
+  "LinkedIn:HR Associate": 10,
+  "LinkedIn:UNICEF Pakistan": 10,
   "LinkedIn:UNOPS Pakistan": 10,
   "LinkedIn:WHO Pakistan": 10,
   "LinkedIn:UNDP Pakistan": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Shell Pakistan": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:Shell Pakistan": 10,
   "LinkedIn:Wafi Energy": 10,
-  "LinkedIn:Pakistan State Oil": 10,
+  "LinkedIn:Pakistan State Oil": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:OGDCL": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Attock": 10,
   "LinkedIn:PARCO": 10
@@ -146,15 +146,15 @@
    "fit": "Best fit"
   },
   {
-   "title": "Program Officer - HR",
-   "company": "Ghazali Education Foundation Pakistan",
-   "location": "Lahore, Punjab, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/program-officer-hr-at-ghazali-education-foundation-pakistan-4497127377",
+   "title": "Assistant Manager – Logistics & Administration",
+   "company": "The Citizens Foundation",
+   "location": "Karachi Division, Sindh, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/assistant-manager-%E2%80%93-logistics-administration-at-the-citizens-foundation-4506158634",
    "source": "LinkedIn",
-   "date": "2026-12-03",
-   "first_seen": "2026-12-04",
-   "score": 75,
-   "fit": "Best fit"
+   "date": "2026-12-24",
+   "first_seen": "2026-12-26",
+   "score": 70,
+   "fit": "Good fit"
   },
   {
    "title": "Assistant Manager Regional HR",
@@ -201,14 +201,14 @@
    "fit": "Good fit"
   },
   {
-   "title": "Systems & Infrastructure Administrator",
-   "company": "PARCO - Pak-Arab Refinery Limited",
+   "title": "Head of Pharmacy",
+   "company": "Human Linked",
    "location": "Karāchi, Sindh, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/systems-infrastructure-administrator-at-parco-pak-arab-refinery-limited-4497613959",
+   "url": "https://pk.linkedin.com/jobs/view/head-of-pharmacy-at-human-linked-4504266367",
    "source": "LinkedIn",
-   "date": "2026-12-02",
-   "first_seen": "2026-12-04",
-   "score": 65,
+   "date": "2026-12-25",
+   "first_seen": "2026-12-26",
+   "score": 60,
    "fit": "Good fit"
   },
   {
@@ -1213,39 +1213,6 @@
    "fit": "Good fit"
   },
   {
-   "title": "Director Business Growth Partner (South)",
-   "company": "PTCL.Official",
-   "location": "Karāchi, Sindh, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/director-business-growth-partner-south-at-ptcl-official-4498142898",
-   "source": "LinkedIn",
-   "date": "2026-12-03",
-   "first_seen": "2026-12-04",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Recruitment Project Manager – Bulk Hiring, Middle East",
-   "company": "SPERTON - Where Great People Meet",
-   "location": "Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/recruitment-project-manager-%E2%80%93-bulk-hiring-middle-east-at-sperton-where-great-people-meet-4498230137",
-   "source": "LinkedIn",
-   "date": "2026-12-03",
-   "first_seen": "2026-12-04",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Operations Support Specialist - TJ / 2008726",
-   "company": "Recruit AI",
-   "location": "Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/operations-support-specialist-tj-2008726-at-recruit-ai-4498205545",
-   "source": "LinkedIn",
-   "date": "2026-12-03",
-   "first_seen": "2026-12-04",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
    "title": "Senior Manager Stock Base Operations",
    "company": "Zong 5G",
    "location": "Islāmābād, Pakistan",
@@ -1275,17 +1242,6 @@
    "source": "LinkedIn",
    "date": "2026-12-03",
    "first_seen": "2026-12-07",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Enablement Operations Manager",
-   "company": "brightwheel",
-   "location": "Islamabad, Islāmābād, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/enablement-operations-manager-at-brightwheel-4495408268",
-   "source": "LinkedIn",
-   "date": "2026-12-02",
-   "first_seen": "2026-12-04",
    "score": 60,
    "fit": "Good fit"
   },
