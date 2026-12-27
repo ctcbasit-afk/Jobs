@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-26T09:13Z",
+ "updated": "2026-12-27T09:38Z",
  "status": {
   "LinkedIn:HR Manager": 10,
   "LinkedIn:Project Manager": 10,
-  "LinkedIn:Operations Manager": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Programme Manager": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:Operations Manager": 10,
+  "LinkedIn:Programme Manager": 10,
   "LinkedIn:Head of HR": 10,
   "LinkedIn:HR Officer": 10,
-  "LinkedIn:Admin Officer": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Project Coordinator": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Programme Officer": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:Admin Officer": 10,
+  "LinkedIn:Project Coordinator": 10,
+  "LinkedIn:Programme Officer": 10,
   "LinkedIn:Operations Officer": 10,
   "LinkedIn:HR Associate": 10,
   "LinkedIn:UNICEF Pakistan": 10,
   "LinkedIn:UNOPS Pakistan": 10,
   "LinkedIn:WHO Pakistan": 10,
-  "LinkedIn:UNDP Pakistan": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:UNDP Pakistan": 10,
   "LinkedIn:Shell Pakistan": 10,
   "LinkedIn:Wafi Energy": 10,
-  "LinkedIn:Pakistan State Oil": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:OGDCL": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:Pakistan State Oil": 10,
+  "LinkedIn:OGDCL": 10,
   "LinkedIn:Attock": 10,
   "LinkedIn:PARCO": 10
  },
@@ -201,6 +201,39 @@
    "fit": "Good fit"
   },
   {
+   "title": "Project Manager",
+   "company": "Accelerec Ltd.",
+   "location": "Karāchi, Sindh, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/project-manager-at-accelerec-ltd-4505511571",
+   "source": "LinkedIn",
+   "date": "2026-12-27",
+   "first_seen": "2026-12-27",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Senior Project Manager – Enterprise (AVP / VP) - TJ / 2035916",
+   "company": "Recruit AI",
+   "location": "Karāchi, Sindh, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/senior-project-manager-%E2%80%93-enterprise-avp-vp-tj-2035916-at-recruit-ai-4506624314",
+   "source": "LinkedIn",
+   "date": "2026-12-26",
+   "first_seen": "2026-12-27",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Project Director – High-Rise Construction",
+   "company": "People Perfect",
+   "location": "Lahore, Punjab, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/project-director-%E2%80%93-high-rise-construction-at-people-perfect-4506609163",
+   "source": "LinkedIn",
+   "date": "2026-12-26",
+   "first_seen": "2026-12-27",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
    "title": "Head of Pharmacy",
    "company": "Human Linked",
    "location": "Karāchi, Sindh, Pakistan",
@@ -296,6 +329,17 @@
    "source": "LinkedIn",
    "date": "2026-12-24",
    "first_seen": "2026-12-25",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Facility Lead-Logistics",
+   "company": "Daraz",
+   "location": "Karachi Division, Sindh, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/facility-lead-logistics-at-daraz-4505204706",
+   "source": "LinkedIn",
+   "date": "2026-12-24",
+   "first_seen": "2026-12-27",
    "score": 60,
    "fit": "Good fit"
   },
@@ -1114,17 +1158,6 @@
    "fit": "Good fit"
   },
   {
-   "title": "Project Director – Embedded Systems",
-   "company": "Teresol Pvt. Ltd.",
-   "location": "Islamabad, Islāmābād, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/project-director-%E2%80%93-embedded-systems-at-teresol-pvt-ltd-4498879347",
-   "source": "LinkedIn",
-   "date": "2026-12-05",
-   "first_seen": "2026-12-05",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
    "title": "Restaurant Operations Manager - Multi-Location - TJ / 2010686",
    "company": "Recruit AI",
    "location": "Lahore, Punjab, Pakistan",
@@ -1169,39 +1202,6 @@
    "fit": "Good fit"
   },
   {
-   "title": "Operations Manager",
-   "company": "The Lily Pad",
-   "location": "Lahore, Punjab, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/operations-manager-at-the-lily-pad-4495785095",
-   "source": "LinkedIn",
-   "date": "2026-12-04",
-   "first_seen": "2026-12-05",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Pharmaceutical Field Operations Manager - TJ / 2010442",
-   "company": "Recruit AI",
-   "location": "Lahore, Punjab, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/pharmaceutical-field-operations-manager-tj-2010442-at-recruit-ai-4498525773",
-   "source": "LinkedIn",
-   "date": "2026-12-04",
-   "first_seen": "2026-12-05",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Specialist - Human Resources",
-   "company": "Aga Khan University",
-   "location": "Karachi Division, Sindh, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/specialist-human-resources-at-aga-khan-university-4495781584",
-   "source": "LinkedIn",
-   "date": "2026-12-04",
-   "first_seen": "2026-12-05",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
    "title": "Head of Compliance - JazzSure Insurance",
    "company": "JazzWorld",
    "location": "Karāchi, Sindh, Pakistan",
@@ -1209,17 +1209,6 @@
    "source": "LinkedIn",
    "date": "2026-12-04",
    "first_seen": "2026-12-07",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Senior Manager Stock Base Operations",
-   "company": "Zong 5G",
-   "location": "Islāmābād, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/senior-manager-stock-base-operations-at-zong-5g-4495464234",
-   "source": "LinkedIn",
-   "date": "2026-12-03",
-   "first_seen": "2026-12-05",
    "score": 60,
    "fit": "Good fit"
   },
