@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-27T09:38Z",
+ "updated": "2026-12-28T10:34Z",
  "status": {
-  "LinkedIn:HR Manager": 10,
-  "LinkedIn:Project Manager": 10,
+  "LinkedIn:HR Manager": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:Project Manager": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Operations Manager": 10,
   "LinkedIn:Programme Manager": 10,
   "LinkedIn:Head of HR": 10,
   "LinkedIn:HR Officer": 10,
-  "LinkedIn:Admin Officer": 10,
-  "LinkedIn:Project Coordinator": 10,
+  "LinkedIn:Admin Officer": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:Project Coordinator": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Programme Officer": 10,
   "LinkedIn:Operations Officer": 10,
   "LinkedIn:HR Associate": 10,
   "LinkedIn:UNICEF Pakistan": 10,
   "LinkedIn:UNOPS Pakistan": 10,
   "LinkedIn:WHO Pakistan": 10,
-  "LinkedIn:UNDP Pakistan": 10,
+  "LinkedIn:UNDP Pakistan": 9,
   "LinkedIn:Shell Pakistan": 10,
   "LinkedIn:Wafi Energy": 10,
   "LinkedIn:Pakistan State Oil": 10,
@@ -76,28 +76,6 @@
    "source": "LinkedIn",
    "date": "2026-12-09",
    "first_seen": "2026-12-13",
-   "score": 80,
-   "fit": "Best fit"
-  },
-  {
-   "title": "Deputy Manager Power Projects",
-   "company": "Human Linked",
-   "location": "Karāchi, Sindh, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/deputy-manager-power-projects-at-human-linked-4496188785",
-   "source": "LinkedIn",
-   "date": "2026-12-06",
-   "first_seen": "2026-12-06",
-   "score": 80,
-   "fit": "Best fit"
-  },
-  {
-   "title": "Sr. Project Manager - Mobile Application",
-   "company": "HBOX Digital Pakistan",
-   "location": "Karachi Division, Sindh, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/sr-project-manager-mobile-application-at-hbox-digital-pakistan-4498535690",
-   "source": "LinkedIn",
-   "date": "2026-12-04",
-   "first_seen": "2026-12-06",
    "score": 80,
    "fit": "Best fit"
   },
@@ -201,6 +179,17 @@
    "fit": "Good fit"
   },
   {
+   "title": "Operations Training Specialist",
+   "company": "Office Automation Services",
+   "location": "Karāchi, Sindh, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/operations-training-specialist-at-office-automation-services-4504781407",
+   "source": "LinkedIn",
+   "date": "2026-12-28",
+   "first_seen": "2026-12-28",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
    "title": "Project Manager",
    "company": "Accelerec Ltd.",
    "location": "Karāchi, Sindh, Pakistan",
@@ -241,6 +230,17 @@
    "source": "LinkedIn",
    "date": "2026-12-25",
    "first_seen": "2026-12-26",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Head of Impact & ESG, Acumen Climate Action Pakistan Fund (ACAP)",
+   "company": "Acumen",
+   "location": "Karāchi, Sindh, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/head-of-impact-esg-acumen-climate-action-pakistan-fund-acap-at-acumen-4497528080",
+   "source": "LinkedIn",
+   "date": "2026-12-25",
+   "first_seen": "2026-12-28",
    "score": 60,
    "fit": "Good fit"
   },
@@ -340,6 +340,28 @@
    "source": "LinkedIn",
    "date": "2026-12-24",
    "first_seen": "2026-12-27",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Facility Lead (Last Mile Hub)-PK Logistics",
+   "company": "Daraz",
+   "location": "Karachi Division, Sindh, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/facility-lead-last-mile-hub-pk-logistics-at-daraz-4505203730",
+   "source": "LinkedIn",
+   "date": "2026-12-24",
+   "first_seen": "2026-12-28",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Client & Property Operations Specialist – Short-Term Rentals (STR)",
+   "company": "CS Outsource",
+   "location": "Lahore, Punjab, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/client-property-operations-specialist-%E2%80%93-short-term-rentals-str-at-cs-outsource-4505200571",
+   "source": "LinkedIn",
+   "date": "2026-12-24",
+   "first_seen": "2026-12-28",
    "score": 60,
    "fit": "Good fit"
   },
@@ -450,6 +472,17 @@
    "source": "LinkedIn",
    "date": "2026-12-22",
    "first_seen": "2026-12-24",
+   "score": 60,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Head of Quality",
+   "company": "Interwood Mobel (Pvt) Ltd.",
+   "location": "Lahore, Punjab, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/head-of-quality-at-interwood-mobel-pvt-ltd-4505169846",
+   "source": "LinkedIn",
+   "date": "2026-12-22",
+   "first_seen": "2026-12-28",
    "score": 60,
    "fit": "Good fit"
   },
@@ -1147,61 +1180,6 @@
    "fit": "Good fit"
   },
   {
-   "title": "Operations Manager",
-   "company": "Kinetic Business Solutions",
-   "location": "Lahore, Punjab, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/operations-manager-at-kinetic-business-solutions-4496199185",
-   "source": "LinkedIn",
-   "date": "2026-12-06",
-   "first_seen": "2026-12-06",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Restaurant Operations Manager - Multi-Location - TJ / 2010686",
-   "company": "Recruit AI",
-   "location": "Lahore, Punjab, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/restaurant-operations-manager-multi-location-tj-2010686-at-recruit-ai-4498912719",
-   "source": "LinkedIn",
-   "date": "2026-12-05",
-   "first_seen": "2026-12-06",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Property Operations Manager – Multifamily Property Industry",
-   "company": "Advanced Asset Management",
-   "location": "Lahore, Punjab, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/property-operations-manager-%E2%80%93-multifamily-property-industry-at-advanced-asset-management-4497750711",
-   "source": "LinkedIn",
-   "date": "2026-12-05",
-   "first_seen": "2026-12-06",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Head of Strategy / Chief Operating Officer (SEVP) - TJ / 2010706",
-   "company": "Recruit AI",
-   "location": "Karāchi, Sindh, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/head-of-strategy-chief-operating-officer-sevp-tj-2010706-at-recruit-ai-4498935391",
-   "source": "LinkedIn",
-   "date": "2026-12-05",
-   "first_seen": "2026-12-06",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Unit Head – SAP Operations & MIS (AVP / VP) - TJ / 2010708",
-   "company": "Recruit AI",
-   "location": "Karāchi, Sindh, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/unit-head-%E2%80%93-sap-operations-mis-avp-vp-tj-2010708-at-recruit-ai-4498924558",
-   "source": "LinkedIn",
-   "date": "2026-12-05",
-   "first_seen": "2026-12-06",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
    "title": "Head of Compliance - JazzSure Insurance",
    "company": "JazzWorld",
    "location": "Karāchi, Sindh, Pakistan",
@@ -1216,32 +1194,10 @@
    "title": "Admin & Event Specialist",
    "company": "Scalemill",
    "location": "Karāchi, Sindh, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/admin-event-specialist-at-scalemill-4497323012",
-   "source": "LinkedIn",
-   "date": "2026-12-03",
-   "first_seen": "2026-12-06",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Admin & Event Specialist",
-   "company": "Scalemill",
-   "location": "Karāchi, Sindh, Pakistan",
    "url": "https://pk.linkedin.com/jobs/view/admin-event-specialist-at-scalemill-4497303772",
    "source": "LinkedIn",
    "date": "2026-12-03",
    "first_seen": "2026-12-07",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Project Manager - Networks",
-   "company": "DWP Group",
-   "location": "Islamabad, Islāmābād, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/project-manager-networks-at-dwp-group-4495927898",
-   "source": "LinkedIn",
-   "date": "2026-11-30",
-   "first_seen": "2026-12-06",
    "score": 60,
    "fit": "Good fit"
   },
