@@ -1,27 +1,27 @@
 {
- "updated": "2026-12-30T10:04Z",
+ "updated": "2026-12-31T09:57Z",
  "status": {
   "LinkedIn:HR Manager": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Project Manager": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:Project Manager": 10,
   "LinkedIn:Operations Manager": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Programme Manager": 10,
-  "LinkedIn:Head of HR": 10,
+  "LinkedIn:Programme Manager": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:Head of HR": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:HR Officer": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Admin Officer": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Project Coordinator": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Programme Officer": 10,
-  "LinkedIn:Operations Officer": 10,
+  "LinkedIn:Programme Officer": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:Operations Officer": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:HR Associate": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:UNICEF Pakistan": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:UNOPS Pakistan": 10,
-  "LinkedIn:WHO Pakistan": 10,
+  "LinkedIn:UNICEF Pakistan": 10,
+  "LinkedIn:UNOPS Pakistan": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:WHO Pakistan": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:UNDP Pakistan": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Shell Pakistan": 10,
-  "LinkedIn:Wafi Energy": 10,
+  "LinkedIn:Shell Pakistan": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:Wafi Energy": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Pakistan State Oil": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:OGDCL": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Attock": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:PARCO": 10
+  "LinkedIn:PARCO": "error: HTTP Error 429: Too Many Requests"
  },
  "jobs": [
   {
@@ -154,6 +154,17 @@
    "date": "2026-12-21",
    "first_seen": "2026-12-22",
    "score": 65,
+   "fit": "Good fit"
+  },
+  {
+   "title": "Project Manager (Ebook only ) – Night Shift",
+   "company": "Innovatix Hub",
+   "location": "Karāchi, Sindh, Pakistan",
+   "url": "https://pk.linkedin.com/jobs/view/project-manager-ebook-only-%E2%80%93-night-shift-at-innovatix-hub-4505709618",
+   "source": "LinkedIn",
+   "date": "2026-12-31",
+   "first_seen": "2026-12-31",
+   "score": 60,
    "fit": "Good fit"
   },
   {
@@ -1088,50 +1099,6 @@
    "source": "LinkedIn",
    "date": "2026-12-10",
    "first_seen": "2026-12-15",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Human Resources Manager",
-   "company": "GOLDLION",
-   "location": "Islamabad, Islāmābād, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/human-resources-manager-at-goldlion-4477522144",
-   "source": "LinkedIn",
-   "date": "2026-12-09",
-   "first_seen": "2026-12-09",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Operations Manager",
-   "company": "The Trexa",
-   "location": "Islamabad, Islāmābād, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/operations-manager-at-the-trexa-4497969603",
-   "source": "LinkedIn",
-   "date": "2026-12-09",
-   "first_seen": "2026-12-09",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Ops Excellence Manager-Logistics",
-   "company": "Daraz",
-   "location": "Karachi Division, Sindh, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/ops-excellence-manager-logistics-at-daraz-4483632317",
-   "source": "LinkedIn",
-   "date": "2026-12-09",
-   "first_seen": "2026-12-09",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Healthcare Operations Specialist",
-   "company": "Edge",
-   "location": "Karāchi, Sindh, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/healthcare-operations-specialist-at-edge-4500203710",
-   "source": "LinkedIn",
-   "date": "2026-12-09",
-   "first_seen": "2026-12-09",
    "score": 60,
    "fit": "Good fit"
   },
