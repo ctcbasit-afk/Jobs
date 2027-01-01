@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-31T09:57Z",
+ "updated": "2027-01-01T10:27Z",
  "status": {
   "LinkedIn:HR Manager": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Project Manager": 10,
+  "LinkedIn:Project Manager": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Operations Manager": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Programme Manager": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Head of HR": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:HR Officer": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Admin Officer": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Project Coordinator": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:Project Coordinator": 10,
   "LinkedIn:Programme Officer": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Operations Officer": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:HR Associate": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:UNICEF Pakistan": 10,
+  "LinkedIn:UNICEF Pakistan": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:UNOPS Pakistan": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:WHO Pakistan": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:UNDP Pakistan": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Shell Pakistan": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Wafi Energy": "error: HTTP Error 429: Too Many Requests",
+  "LinkedIn:Wafi Energy": 10,
   "LinkedIn:Pakistan State Oil": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:OGDCL": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Attock": "error: HTTP Error 429: Too Many Requests",
@@ -43,17 +43,6 @@
    "source": "LinkedIn",
    "date": "2026-12-17",
    "first_seen": "2026-12-17",
-   "score": 80,
-   "fit": "Best fit"
-  },
-  {
-   "title": "Head of Program and Operational Design",
-   "company": "The Citizens Foundation",
-   "location": "Karachi Division, Sindh, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/head-of-program-and-operational-design-at-the-citizens-foundation-4500674622",
-   "source": "LinkedIn",
-   "date": "2026-12-10",
-   "first_seen": "2026-12-10",
    "score": 80,
    "fit": "Best fit"
   },
@@ -1037,39 +1026,6 @@
    "fit": "Good fit"
   },
   {
-   "title": "HEAD OF HOSPITALITY",
-   "company": "American Lycetuff DNK School System",
-   "location": "Lahore, Punjab, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/head-of-hospitality-at-american-lycetuff-dnk-school-system-4499692668",
-   "source": "LinkedIn",
-   "date": "2026-12-10",
-   "first_seen": "2026-12-10",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Senior Operations Manager - Airline Catering - TJ / 2011882",
-   "company": "Recruit AI",
-   "location": "Lahore, Punjab, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/senior-operations-manager-airline-catering-tj-2011882-at-recruit-ai-4498724229",
-   "source": "LinkedIn",
-   "date": "2026-12-10",
-   "first_seen": "2026-12-10",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Head of Global Fundraising – Non-Profit Organization",
-   "company": "Fulcrum Pvt. Limited",
-   "location": "Karachi Division, Sindh, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/head-of-global-fundraising-%E2%80%93-non-profit-organization-at-fulcrum-pvt-limited-4500835259",
-   "source": "LinkedIn",
-   "date": "2026-12-10",
-   "first_seen": "2026-12-10",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
    "title": "Managing Director – NEECA",
    "company": "National Consulting for Business and Management Solutions (Pvt) Ltd.",
    "location": "Islāmābād, Pakistan",
@@ -1132,17 +1088,6 @@
    "source": "LinkedIn",
    "date": "2026-12-22",
    "first_seen": "2026-12-24",
-   "score": 50,
-   "fit": "Check"
-  },
-  {
-   "title": "Assistant Manager, Claims Operations - TJ / 2011626",
-   "company": "Recruit AI",
-   "location": "Karāchi, Sindh, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/assistant-manager-claims-operations-tj-2011626-at-recruit-ai-4500013429",
-   "source": "LinkedIn",
-   "date": "2026-12-08",
-   "first_seen": "2026-12-10",
    "score": 50,
    "fit": "Check"
   }
