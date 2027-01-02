@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:27Z",
+ "updated": "2027-01-02T09:44Z",
  "status": {
   "LinkedIn:HR Manager": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Project Manager": "error: HTTP Error 429: Too Many Requests",
@@ -7,8 +7,8 @@
   "LinkedIn:Programme Manager": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Head of HR": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:HR Officer": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Admin Officer": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Project Coordinator": 10,
+  "LinkedIn:Admin Officer": 10,
+  "LinkedIn:Project Coordinator": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Programme Officer": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Operations Officer": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:HR Associate": "error: HTTP Error 429: Too Many Requests",
@@ -16,8 +16,8 @@
   "LinkedIn:UNOPS Pakistan": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:WHO Pakistan": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:UNDP Pakistan": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Shell Pakistan": "error: HTTP Error 429: Too Many Requests",
-  "LinkedIn:Wafi Energy": 10,
+  "LinkedIn:Shell Pakistan": 10,
+  "LinkedIn:Wafi Energy": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Pakistan State Oil": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:OGDCL": "error: HTTP Error 429: Too Many Requests",
   "LinkedIn:Attock": "error: HTTP Error 429: Too Many Requests",
@@ -43,17 +43,6 @@
    "source": "LinkedIn",
    "date": "2026-12-17",
    "first_seen": "2026-12-17",
-   "score": 80,
-   "fit": "Best fit"
-  },
-  {
-   "title": "Logistics Officer (Head of Logistics & Deputy Head of Supply Chain) - CSTII - Islamabad, Pakistan",
-   "company": "World Food Programme",
-   "location": "Islamabad, Islāmābād, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/logistics-officer-head-of-logistics-deputy-head-of-supply-chain-cstii-islamabad-pakistan-at-world-food-programme-4500875495",
-   "source": "LinkedIn",
-   "date": "2026-12-10",
-   "first_seen": "2026-12-11",
    "score": 80,
    "fit": "Best fit"
   },
@@ -993,17 +982,6 @@
    "fit": "Good fit"
   },
   {
-   "title": "Manager - Global Mobility Programmes",
-   "company": "Aga Khan University",
-   "location": "Karachi Division, Sindh, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/manager-global-mobility-programmes-at-aga-khan-university-4499116614",
-   "source": "LinkedIn",
-   "date": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
    "title": "Project Manager",
    "company": "Accelerec Ltd.",
    "location": "Kasur, Punjab, Pakistan",
@@ -1022,17 +1000,6 @@
    "source": "LinkedIn",
    "date": "2026-12-11",
    "first_seen": "2026-12-15",
-   "score": 60,
-   "fit": "Good fit"
-  },
-  {
-   "title": "Managing Director – NEECA",
-   "company": "National Consulting for Business and Management Solutions (Pvt) Ltd.",
-   "location": "Islāmābād, Pakistan",
-   "url": "https://pk.linkedin.com/jobs/view/managing-director-%E2%80%93-neeca-at-national-consulting-for-business-and-management-solutions-pvt-ltd-4498713857",
-   "source": "LinkedIn",
-   "date": "2026-12-10",
-   "first_seen": "2026-12-11",
    "score": 60,
    "fit": "Good fit"
   },
